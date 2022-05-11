@@ -7,21 +7,19 @@
 }
 .contact_box1_C1{
   padding:2rem 0 0 0;
-  background-image: linear-gradient(
-    172deg,
-    #ffffff 41%,
-    #f7f7f7 calc(35% + 2px)
-  );
+  
   border-radius: 2rem;
 }
 .contact_box1_img {
   padding: 1rem 0rem 0rem 0rem;
-  width: 45%;
+  width: 92%;
 }
 .contact_box1_h{
-font-size: 2rem;
+font-size: 2.5rem;
 font-weight: bold;
 padding: 0.5rem 1.5rem 0rem 0rem;
+color: #E12121;
+
 }
 /* .contact_box1 {
   padding: 2rem 2rem 1.8rem 2rem;
@@ -52,6 +50,15 @@ padding: 0.5rem 1.5rem 0rem 0rem;
   font-weight: normal;
   padding:1rem;
   font-size: 1.3rem;
+  color: #707070;
+
+}
+.contact_get {
+  font-weight: 600;
+  
+  font-size: 2.5rem;
+  color: #707070;
+
 }
 .contact_box2_form {
   display: flex;
