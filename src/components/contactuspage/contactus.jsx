@@ -43,21 +43,23 @@ import Footer from '../footer/footer';
         <div className='contact'>
 
         <div className="contact_box1">
+        <div className='contact_us_heading_box'>
+           <h1 className="contact_box1_h">Contact Us</h1>
+           
+           </div>
             <center >
                
             
              <div className="contact_box1_C1" >
             <img className="contact_box1_img" src={require("./banner1.png")} alt="img"/>
            </div>
-           <div className='contact_us_heading_box'>
-           <h1 className="contact_box1_h">Contact Us</h1>
-           <BsFillTelephoneFill className='contact_box1_icon'/>
-           </div>
+           
  
             <p className='contact_para'>Ideas, problems, suggestions? We would love to hear from you.
              Please contact us using the information below or by filling out the following form. A Fori representative
               will get back to you as soon as possible.
               </p>
+              <h1 className='contact_get'>Get in Touch</h1>
               <form ref={form} onSubmit={sendEmail} className="contact_box2_form">
              <input type="text" name="name"  id="name"placeholder="Name" className="contact_box2_input" value={input.name} onChange={message} />
             <input type="email" name="email" id="email" placeholder="Your Email" className="contact_box2_input " value={input.email} onChange={message}/>
