@@ -18,7 +18,6 @@ function NewsLetter(){
 
     const register=(e)=>{
         e.preventDefault();
-        console.log(input)
         setRecord((prev)=>{
             return input
         });

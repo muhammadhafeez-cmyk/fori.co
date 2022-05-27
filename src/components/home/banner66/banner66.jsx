@@ -12,9 +12,11 @@ function Banner66 (){
           borderRadius: "1rem",
           boxShadow: '0 3px 5px 2px lightgrey',
           padding: '2rem 0 1rem 2rem',
-          margin:".5rem",
-          width:"35%",
-          backgroundColor:"#f9f9f9"
+
+          width:"100%",
+        //   height:"45rem",
+          backgroundColor:"#f9f9f9",
+          
         },
       });
   
@@ -22,19 +24,21 @@ function Banner66 (){
     return(
         <>
         <div className="b66">
+        <div className='b66__paper'>
         <Paper className={classes.root}>
                 <h1 className='b66_card_heading'>Acheivments</h1>
                 <ul className='b66_Card_list'>
-                    {data1.map((i)=>{
+                    {data1.map((i,index)=>{
                     
-               return  <div className='b66_card_points'><BsCheck2Circle/> <li className='b66_Card_L'>{i}</li></div>
+               return  <div className='b66_card_points' key={index}><BsCheck2Circle/> <li className='b66_Card_L'>{i}</li></div>
             })}
                 </ul>
                 <div style={{width:"100%"}}>
-                <img style={{width:"100%"}} src={require("./Group48.png")}/>
+                <img style={{width:"100%"}} src={require("./Group48.png")} alt="group"/>
                 </div>
             </Paper>
-            <div  style={{width:"80%",padding:"4rem 3rem 1rem 2rem"}}>
+            </div>
+            <div className='b66_paraBtn'>
             <p className='b66_para'> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
              dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
               Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat

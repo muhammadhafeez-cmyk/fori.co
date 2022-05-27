@@ -1,11 +1,7 @@
 .linegraphresponsive{
     width:100%;
-    height:20rem;;
+    height:35rem;
 }
-/* .areachart{
-    width:100%;
-    height:100%;
-} */
 .recharts-wrapper.areachart{
     position: relative;
     cursor: default;
@@ -20,38 +16,31 @@
 } */
 .recharts-surface{
     width: 100%;
-    padding: 0rem 2rem 0rem 0rem;
+    /* padding: 0rem 0.9rem 0rem 0rem; */
+}
+.recharts-label{
+    /* padding-right: 2rem; */
+text-anchor: middle;
+}
+.recharts-text {
+    font-size: 1rem;
 }
 
+@media only screen and (max-width: 1300px) {
 
-@media only screen and (max-width: 850px) {
 
-
-    .b3_b3_imges {
-
-        padding: 1rem 0rem;
-        width: 100%;
-        /* filter: drop-shadow(1px 1px 1px grey); */
+    .linegraphresponsive{
+        width:100%;
+        height:30rem;
     }
 
-    .b3_b3 {
-
-        padding: .2rem;
-        gap: 2rem;
-    }
-
-    .recharts-surface {
-
-        padding: 0rem 1rem 0rem 0rem;
-    }
+}
+@media only screen and (max-width: 500px) {
 
 
-    .b4_b1_right {
-        margin-top: 2rem;
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-        gap: 2rem;
+    .linegraphresponsive{
+        width:100%;
+        height:18rem;
     }
 
 }
