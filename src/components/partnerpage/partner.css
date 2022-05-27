@@ -122,3 +122,22 @@
     }
 }
 
+.partner_new_img{
+  background-color: #E12121;
+  width: 100%;
+  padding: 0rem 0rem 1rem 0rem;
+}
+
+.partner_box2_img {
+  padding: 0rem 0rem 0rem 0rem;
+  width: 65%;
+  position:relative;
+  
+}
+.partner_team_box-p1 {
+  /* margin: 0px .5rem; */
+  font-size: 1.05rem;
+  text-align: center;
+  color: #F9F9F9;
+  padding: 0rem 0rem 0rem 0rem;
+}
