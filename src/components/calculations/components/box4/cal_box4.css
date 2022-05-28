@@ -65,6 +65,12 @@
     width:100%;
     margin:0rem;
 }
+.kmsshared>input:focus{
+    border: 1px solid #707070;
+    outline-width: 0;
+}
+
+
 .notify1{
     color:red;
     font-size: .8rem;
@@ -126,31 +132,81 @@
       border-radius: 1rem;
       width:100%;
   }
+
+  #country:focus{
+    border: none;
+    outline-width: 0;
+}
   .country_option{
       background-color: white;
       color:black;
       padding: 2rem 2rem;
+     
   }
 
 .graphs__container{
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
+    /* align-items: center; */
     gap:2rem;
     padding-top:2rem ;
 }
 .graphs__container__cards{
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    /* justify-content: center; */
     /* align-items:; */
     gap:2rem;
     width: 40rem;
-    height: 45rem;
+    height: 46rem;
+}
+.graphs__container__cards p{
+    margin:0;
+}
+.graphs__container__firstcard{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    height:100%;
+}
+.graphs__container__fcard_header *{
+    color:#707070;
+    padding:.8rem;
+
+
+}
+.graphs__container__firstcard h5{
+    color:#707070;
+}
+.graphs__container__fcard{
+    display:flex;
+    flex-direction:column;
+    color:#707070;
+    gap:1rem;
+
+    
+    
+   
+}
+.graphs__container__fcard__childs{
+    padding:1.5rem;
+    font-size:1.3rem;
+    color:white;
+    
+}
+.graphs__container__fcard__childs:nth-child(1){
+    background-color:rgb(71 188 4)
+
+
+}
+.graphs__container__fcard__childs:nth-child(2){
+    background-color:rgb(70 107 150)
+}
+.graphs__container__fcard__childs:nth-child(3){
+    background-color: rgb(235 132 129)
 }
 .graphs__container__cards>p{
-    color:#707070;
     text-align: center;
 }
 
@@ -204,7 +260,7 @@
         text-align: left;
         padding: 0rem 0rem;
         position: absolute;
-        top: 6rem;
+        top: 5rem;
         left: 3rem;
     }
     .notify2 {
@@ -213,10 +269,14 @@
         text-align: left;
         padding: 0rem 0rem;
         position: absolute;
-        top: 6rem;
+        top: 3rem;
         left: 3rem;
 
 
+    }
+    .graphs__container__fcard__childs{
+        padding:0.5rem;
+        font-size:1rem;
     }
   
 }

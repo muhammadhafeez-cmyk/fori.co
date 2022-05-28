@@ -171,7 +171,7 @@ function SignUp() {
 
   return (
     <div className="signup_page">
-      <Paper elevation={3} style={{ padding: '2rem' }}>
+      <Paper elevation={3} style={{ padding: '5rem' }}>
         <div className="signup_form">
 
 
@@ -187,27 +187,30 @@ function SignUp() {
             <div className="OR_div"><hr className="OR_hr" /><span>OR</span><hr className="OR_hr" /></div>
 
             {/* <label htmlFor="name" className="form-Labels">Name</label> */}
+            <div>
             <input type="text" placeholder="Enter Name" name="name" required className="signup_input_box" value={userData.name} onChange={userInfo} />
             {validate.name ? <p style={{ color: "red", fontSize: "0.7rem" }}>"Atleast 4 Character Name is required"</p> : null}
-
+            </div>
             {/* <label htmlFor="email" className="form-Labels">Email</label> */}
+            <div>
             <input type="text" placeholder="Enter Email" name="email" required className="signup_input_box" value={userData.email} onChange={userInfo} autoComplete="on" />
             {validate.email ? <p style={{ color: "red", fontSize: "0.7rem" }} >"Valid email(example@abc.com) is required"</p> : null}
             {alreadyEmail ? null : <p style={{ color: "red", fontSize: "0.7rem" }} >"Already Registered. Please Login"</p>}
-
+            </div>
             {/* <label htmlFor="psw" className="form-Labels">Password</label> */}
             <div className="password_box" >
               <input type={showpswrd ? "text" : "password"} placeholder="Enter Password" name="password" className="signup_input_box password-input" value={userData.password} onChange={userInfo} />
               <button type="button" onClick={() => setShowpswrd(!showpswrd)} style={{ borderRadius: "0rem .5rem .5rem 0rem", border: "none", padding: "0.5rem" }}>{!showpswrd ? <BiShowAlt /> : <BiHide />}</button>
-            </div>
+            
             {validate.password ? <p style={{ color: "red", fontSize: "0.7rem" }}>Password should be 8 digit long</p> : null}
-
+            </div>
             {/* <label htmlFor="psw-repeat" className="form-Labels">Confirm Password</label> */}
             <div className="password_box" >
               <input type={showpswrd ? "text" : "password"} placeholder="Confirm password" name="passwordrepeat" required className="signup_input_box password-input" value={userData.passwordrepeat} onChange={userInfo} />
               <button type="button" onClick={() => setShowpswrd(!showpswrd)} style={{ borderRadius: "0rem .5rem .5rem 0rem", border: "none", padding: "0.5rem" }}>{!showpswrd ? <BiShowAlt /> : <BiHide />}</button>
-            </div>
+            
             {validate.passwordrepeat ? <p style={{ color: "red", fontSize: "0.7rem" }}>"Password didn't Matched"</p> : null}
+            </div>
             <br></br>
             {/* <p>By creating an account you agree to our <a href="#" >Terms & Privacy</a>.</p> */}
 

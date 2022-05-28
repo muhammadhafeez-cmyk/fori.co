@@ -3,6 +3,8 @@ import "./cal_box3.css";
 import Linegraph from '../linechart/linegraph';
 import Piechart from '../piechart/piechart';
 // import {data}from "../piechart/piechart.jsx";
+
+
 function Cal_box3() {
   const dataline = [
     {name: 'Year 1',Carbon_Emissions_Saved: 0.0292},
@@ -12,11 +14,12 @@ function Cal_box3() {
     {name: 'Year 5',Carbon_Emissions_Saved: 4.7916}
   ];
   const data = [
-    { name: 'Passenger Cars', value: 41,color:"#2f0051"},
-    { name: 'Comercial Cars', value:12,color:"#59088d"},
-    { name: 'Aviation', value: 8,color:"#ffa20c"},
-    { name: 'Shipping & rai', value: 14,color:"#8c0000"},
-    { name: 'Trucks', value: 25,color:"#fb0000"}
+    { name: `Passenger Cars contribution %`, value: 41,color:"#2f0051"},
+    { name: "Comercial Cars contribution %", value:12,color:"#59088d"},
+    { name: 'Trucks and heavy vehicles contribution %', value: 25,color:"#fb0000"},
+    { name: 'Aviation contribution %', value: 8,color:"#ffa20c"},
+    { name: 'Shipping & rai contribution %', value: 14,color:"#8c0000"},
+    
   ];
 
   return (
@@ -45,7 +48,7 @@ function Cal_box3() {
       </div> */}
     </div>
     <div className="b3_b4">
-        <h1>Each shared EV reduce 15 private cars. In 2020 Private cars produced 41% of Transport sector <CO/><a href='https://www.fueleconomy.gov/' target="_blank" rel="noopener noreferrer"> [9] </a></h1>
+        <h1>Each shared EV reduce 15 private cars. In 2020 <a href='https://www.fueleconomy.gov/' target="_blank" rel="noopener noreferrer">Private cars contributed 41%</a> to the Transport sector <CO/></h1>
          <div className="b3_b4_img">
           <>
          <Piechart data={data} legend={false} styless={{width:"50%",height:230}}/>
