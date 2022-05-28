@@ -17,11 +17,28 @@
     font-size: 1.3rem;
     padding: 1rem;
     margin:0px;
-    color:#808080;
+    color:#707070;
 
 }
 .calculations_box1>center>p>a{
     font-weight: normal;
-    font-size: 1rem;
 
+}
+.calculations_page a { 
+    text-decoration: none;
+    color:#707070;
+    font-size: 1.4rem;
+    /* font-style: italic; */
+    
+
+    font-family: 'Barlow', sans-serif;
+    
+}
+
+.calculations_page a:hover { 
+    text-decoration: underline;
+
+    color: #e12121
+
+    
 }

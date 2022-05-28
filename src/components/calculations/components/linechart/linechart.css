@@ -1,29 +1,25 @@
 .linegraphresponsive{
-    width:100%;
+    width:95%;
     height:35rem;
 }
-.recharts-wrapper.areachart{
+/* .recharts-wrapper.areachart{
     position: relative;
     cursor: default;
     width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
-}
+} */
 /* .recharts-label{
     transform-origin: 5% 46%;
     transform: rotate(-90deg);
 } */
-.recharts-surface{
-    width: 100%;
-    /* padding: 0rem 0.9rem 0rem 0rem; */
-}
+
 .recharts-label{
-    /* padding-right: 2rem; */
 text-anchor: middle;
 }
 .recharts-text {
-    font-size: 1rem;
+    font-size: .8rem;
 }
 
 @media only screen and (max-width: 1300px) {

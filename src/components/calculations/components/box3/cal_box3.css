@@ -1,5 +1,6 @@
 .cal_b3{
 text-align: center;
+color:#707070;
 }
 .b3_b1{
     display: flex;
@@ -65,9 +66,11 @@ text-align: center;
     /* filter:drop-shadow(1px 1px 1px grey) */ 
 }
 .b3_equation{
-    font-size: 1rem;
+    font-size: 1.4rem;
     padding: 0.5rem 0rem ;
     border-radius: 0.6rem;
+    font-family: 'Barlow', sans-serif;
+    
     
 }
 .b3_lineGraph{
@@ -113,7 +116,6 @@ text-align: center;
 }
 .b3_b4>h1>a{
     font-weight: normal;
-    font-size: 1rem;
 }
 @media only screen and (max-width: 1300px) {
     .b3_b3_imges{

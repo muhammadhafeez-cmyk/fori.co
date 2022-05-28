@@ -1,14 +1,13 @@
 import React,{useEffect,useState} from 'react'
 import axios from "axios";
 import Linegraph from '../linechart/linegraph_bottom';
-import Line from '../linechart/lineChartSec';
 import PieChart from "../piechart/piechart";
 import BarChart from "../barchart/barchart"
 import {Paper} from '@material-ui/core';
 import { makeStyles } from '@mui/styles';
 import "./cal_box4.css";
 var perYearsaving;
-var permonthsaving;
+
 
 function Cla_box4() {
     const [renderGraph,setrenderGraph]=useState(false);
@@ -17,7 +16,9 @@ function Cla_box4() {
     const countries=[{country:"Select Your Country"},{country:"Norway"},{country:"Pakistan"},{country:"China"}]
     const[userinput,setUserinput]=useState({country:"Select Your Country",kms:""});
     const [dataY,setDataY] =useState([])
-    const [dataM,setDataM] =useState([])
+    const [piedata, setpiedata] =useState([])
+    const [tressData,setTressData] = useState(0)
+    const [fuelSaved,setFuelsaved]=useState(0)
 
     const [size, setSize] = useState(window.innerWidth<=500?"18rem":window.innerWidth<=1300 && window.innerWidth>500? '30rem':"35rem")
 
@@ -64,15 +65,22 @@ function Cla_box4() {
           data: { UserInput: { name:userinput.country, KmsShared:userinput.kms} }
         }).then(response => {
           setrenderGraph(true)
-          setPerdaysaving(response.data.perDaySaving)
+          setPerdaysaving(response.data.data.perDaySaving)
+          console.log(response.data.data)
+           setpiedata([
+            { name: 'Diesel Cars %', value: response.data.data.d,color:"red"},
+            { name: 'Petrol Cars %', value: response.data.data.p,color:"orange"},
+            { name: 'Hybrid cars %', value: response.data.data.h,color:"blue"}
+          ])
+          setTressData(response.data.data.TressSaved)
+          setFuelsaved(response.data.data.FuelSavedperkm)
+          
   })}
 
     }
     // .............................................calculation..............................................
 
     useEffect(()=>{
-      permonthsaving=perDaysaving*30;
-      const [month1,month2,month3,month4,month5,month6,month7,month8,month9,month10,month11,month12]=[Math.round(permonthsaving),Math.round(permonthsaving*2),Math.round(permonthsaving*3),Math.round(permonthsaving*4),Math.round(permonthsaving*5),Math.round(permonthsaving*6),Math.round(permonthsaving*7),Math.round(permonthsaving*8),Math.round(permonthsaving*9),Math.round(permonthsaving*10),Math.round(permonthsaving*11),Math.round(permonthsaving*12),]
       perYearsaving=perDaysaving*365;
       const [year1,year2,year3,year4,year5]=[Math.round(perYearsaving),Math.round(perYearsaving*2),Math.round(perYearsaving*3),Math.round(perYearsaving*4),Math.round(perYearsaving*5)]
       setDataY( [
@@ -82,20 +90,7 @@ function Cla_box4() {
           {name: 'Year 4',Carbon_Emissions_Saved_Yearly: year4},
           {name: 'Year 5',Carbon_Emissions_Saved_Yearly: year5}
         ])
-      setDataM( [
-            {name: 'Jan',Carbon_Emissions_Saved_Monthly:month1},
-            {name: 'Feb',Carbon_Emissions_Saved_Monthly:month2},
-            {name: 'Mar',Carbon_Emissions_Saved_Monthly:month3},
-            {name: 'Apr',Carbon_Emissions_Saved_Monthly: month4},
-            {name: 'May',Carbon_Emissions_Saved_Monthly: month5},
-            {name: 'Jun',Carbon_Emissions_Saved_Monthly: month6},
-            {name: 'Jul',Carbon_Emissions_Saved_Monthly: month7},
-            {name: 'Aug',Carbon_Emissions_Saved_Monthly: month8},
-            {name: 'Sep',Carbon_Emissions_Saved_Monthly: month9},
-            {name: 'Oct',Carbon_Emissions_Saved_Monthly: month10},
-            {name: 'Nov',Carbon_Emissions_Saved_Monthly: month11},
-            {name: 'Dec',Carbon_Emissions_Saved_Monthly: month12}
-          ])
+      
           
     },[perDaysaving])
 
@@ -127,11 +122,7 @@ function Cla_box4() {
 
   //   .................................................................................
   // ..........................................piechart data........................................................
-  const piedata = [
-    { name: 'Diesel Cars', value: 41,color:"red"},
-    { name: 'Petrol Cars', value:12,color:"orange"},
-    { name: 'electric cars', value: 8,color:"blue"}
-  ];
+ 
                       
       
     
@@ -186,8 +177,19 @@ function Cla_box4() {
             {/* ....................................first graph........................... */}
                 <div className='graphs__container__cards'>
                     <Paper className={classes.root}> 
-                    <Line data={dataM}/>
-
+                    <div className='graphs__container__firstcard'>
+                    <div className='graphs__container__fcard_header'>
+                    <h2>Congratulation <span role="img" aria-label="congrats">🎉</span></h2>
+                    <p>Your are helping us in saving the planet by promoting ride sharing </p>
+                 
+                    </div>
+                    <h5>Your contribution towards the green planet with this ride is</h5>
+                    <div className='graphs__container__fcard'>
+                      <div className='graphs__container__fcard__childs'>{tressData} trees are relaxed</div>
+                      <div className='graphs__container__fcard__childs'>{(perDaysaving*1000).toFixed(2)} gram of Carbondioxide saved</div>
+                      <div className='graphs__container__fcard__childs'>{fuelSaved.toFixed(2)} liter of fuel saved</div>
+                    </div>
+                    </div>
                     </Paper>
                       <p>you saved {perDaysaving} Kg . Delectus atque odit officiis placeat ipsam nihil vero, necessitatibus dolorem debitis. Sapiente esse dolorum quae et atque veritatis magnam? Commodi, deserunt excepturi.</p>
                 </div>
@@ -206,7 +208,7 @@ function Cla_box4() {
             {/* ......................................3rd graph................................... */}
                 <div className='graphs__container__cards'>
                     <Paper className={classes.root}>
-                      <BarChart/>
+                      <BarChart data={tressData}/>
                     </Paper>
                       <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
                 </div>

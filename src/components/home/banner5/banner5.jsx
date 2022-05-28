@@ -2,9 +2,13 @@ import React, { useState,useRef } from "react";
 import Slider from "react-slick";
 import { debounce } from "lodash";
 import data from "./card-data"
-import {Paper} from '@material-ui/core';
+import Paper from "@material-ui/core/Paper";
 import { makeStyles } from '@mui/styles';
 import "./banner5.css";
+
+
+
+
 
 function Banner5(){
 
@@ -15,14 +19,19 @@ function Banner5(){
     const useStyles = makeStyles({
       root: {
         background: "#C4C4C41A",
-
         border: 0,
         borderRadius: "1rem",
         boxShadow: '0 3px 5px 2px lightgrey',
         color: 'white',
         padding: '2rem 1rem',
-        height:show ? "37rem" : "28rem" 
+        height:show ? "37rem" : "28rem" ,
+
+
       },
+      customBorderRadius: {
+        borderRadius: 25
+      },
+
     });
 
     const classes = useStyles();
@@ -49,6 +58,8 @@ function Banner5(){
       speed:300,
       slidesToScroll: 1,
       variableWidth: true,
+      autoplay:true,
+      autoplaySpeed:1500,
       responsive: [
         {
           breakpoint: 930,
