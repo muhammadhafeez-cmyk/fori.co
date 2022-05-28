@@ -3,7 +3,7 @@ import "./banner1.css";
 import {
   TiSocialLinkedinCircular,
   TiSocialTwitterCircular,
-  TiSocialGooglePlusCircular,
+  TiSocialInstagramCircular,
   TiSocialFacebookCircular,
 } from "react-icons/ti";
 function Banner1() {
@@ -13,24 +13,21 @@ function Banner1() {
         <div className="container1-background">
           <div className="container1-box1">
             <h1 className="container1-box1-heading">
-              Where data and
-              <br /> creativity come <br />
-              together!
+              Where Data and
+              <br /> Creativity come <br />
+              Together!
             </h1>
-            <p className="container1-box1-para">
-              From designing to coding, pilot to scaling and heuristics to
-              machine learning, building your dreams!
-            </p>
             <div className="container1-box1-Social-icons">
-              <TiSocialLinkedinCircular className="c1-icon" />
-              <TiSocialTwitterCircular className="c1-icon" />
-              <TiSocialGooglePlusCircular className="c1-icon" />
-              <TiSocialFacebookCircular className="c1-icon" />
+              <a href="https://www.linkedin.com/company/foriinc" target="blank" rel="noopener noreferrer"><TiSocialLinkedinCircular className="c1-icon" /></a>
+              <a href="https://twitter.com/foriinc2" target="_blank" rel="noopener noreferrer"><TiSocialTwitterCircular className="c1-icon" /></a>
+              <a href="https://www.instagram.com/fori_inc/" target="blank" rel="noopener noreferrer"> <TiSocialInstagramCircular className="c1-icon" /></a>
+              <a href="https://www.facebook.com/foriinc" target="blank" rel="noopener noreferrer"><TiSocialFacebookCircular className="c1-icon" /></a>
+              
             </div>
           </div>
 
           <div className="container1-box1-img">
-            <img src={require("./Team-amico.png")} alt="img" />
+            <img src={require("./Group34.png")} alt="img" />
           </div>
         </div>
       </div>

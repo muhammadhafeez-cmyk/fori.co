@@ -2,7 +2,7 @@ import React from 'react';
 import "./cal_box3.css";
 import Linegraph from '../linechart/linegraph';
 import Piechart from '../piechart/piechart';
-import {data}from "../piechart/piechart.jsx";
+// import {data}from "../piechart/piechart.jsx";
 function Cal_box3() {
   const dataline = [
     {name: 'Year 1',Carbon_Emissions_Saved: 0.0292},
@@ -10,6 +10,13 @@ function Cal_box3() {
     {name: 'Year 3',Carbon_Emissions_Saved: 0.5209},
     {name: 'Year 4',Carbon_Emissions_Saved: 1.6092},
     {name: 'Year 5',Carbon_Emissions_Saved: 4.7916}
+  ];
+  const data = [
+    { name: 'Passenger Cars', value: 41,color:"#2f0051"},
+    { name: 'Comercial Cars', value:12,color:"#59088d"},
+    { name: 'Aviation', value: 8,color:"#ffa20c"},
+    { name: 'Shipping & rai', value: 14,color:"#8c0000"},
+    { name: 'Trucks', value: 25,color:"#fb0000"}
   ];
 
   return (
@@ -27,7 +34,7 @@ function Cal_box3() {
     <div className="b3_b3">
       <h1>Norway can save 4.8 Tons of <CO/> in5 years</h1>
       <div className="b3_b3_imges">
-          {/* <h4>Carbon(B Tons)</h4> */}
+  
           <div className="b3_lineGraph"><Linegraph data={dataline}/></div>
       </div>
     </div>
@@ -38,10 +45,10 @@ function Cal_box3() {
       </div> */}
     </div>
     <div className="b3_b4">
-        <h1>Each shared EV reduce 15 private cars. In 2020 Private cars produced 41% of Transport sector <CO/><a href='https://www.fueleconomy.gov/' target="_blank" rel="noreferrer"> [9] </a></h1>
+        <h1>Each shared EV reduce 15 private cars. In 2020 Private cars produced 41% of Transport sector <CO/><a href='https://www.fueleconomy.gov/' target="_blank" rel="noopener noreferrer"> [9] </a></h1>
          <div className="b3_b4_img">
           <>
-         <Piechart/>
+         <Piechart data={data} legend={false} styless={{width:"50%",height:230}}/>
         <ul className='b3_b4_ul'>
         {data.map((obj,index)=>{
           const color=obj.color;

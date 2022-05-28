@@ -2,24 +2,30 @@
   display:flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 0rem 4.5rem;
+  /* padding: 0rem 4.5rem; */
 
 }
 .contact_box1_C1{
-  padding:2rem 0 0 0;
-  
-  border-radius: 2rem;
+  width: 80%;
+    padding: 1rem 1rem 1rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 .contact_box1_img {
-  padding: 1rem 0rem 0rem 0rem;
-  width: 92%;
+  padding: 0rem 0rem 2rem 0rem;
+  width: 90%;
 }
 .contact_box1_h{
-font-size: 2.5rem;
-font-weight: bold;
-padding: 0.5rem 1.5rem 0rem 0rem;
 color: #E12121;
+  font-weight: bold;
+  font-size: 2.5rem;
 
+}
+.contact_box1-content{
+  padding-top: 2.68rem;
+    display: flex;
+    flex-direction: column;
 }
 /* .contact_box1 {
   padding: 2rem 2rem 1.8rem 2rem;
@@ -29,7 +35,7 @@ color: #E12121;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding-top: 1.5rem;
+    flex-direction: column;
   }
 .contact_box1_icon {
   color: #e21212;
@@ -47,10 +53,10 @@ color: #E12121;
   padding: 1rem 0rem;
 }
 .contact_para {
-  font-weight: normal;
-  padding:1rem;
-  font-size: 1.3rem;
-  color: #707070;
+  font-weight: lighter;
+    font-size: 1.3rem;
+    padding: 1rem;
+    color: #707070;
 
 }
 .contact_get {
@@ -108,4 +114,26 @@ color: #E12121;
   color: #efefef;
   padding: 1rem 0.5rem 1rem 0.5rem;
   margin: 1rem 1rem 1rem 1rem;
+}
+
+@media only screen and (max-width: 1050px) {
+
+  /* .contact{
+    padding: 1rem 2rem;
+  } */
+  .contact_para {
+    padding: 3rem 2rem;
+      text-align: justify;
+
+  
+  }
+  .contact_box1_C1{
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .contact_box1_img {
+    transform: scale(1.4);
+    margin-top: 5rem;
+    width: 120%;
+  }
 }

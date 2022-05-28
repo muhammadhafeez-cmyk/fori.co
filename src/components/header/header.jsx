@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { BrowserRouter as Router,Route,Routes,useParams,NavLink, Link} from 'react-router-dom';
+import { BrowserRouter as Router,Route,Routes,useParams,NavLink} from 'react-router-dom';
 import "./header.css"
 import Home from "../home/home";
-import DashBoard from '../dashBoard/dashboard';
+import Dashboard from '../dashBoard/Dashboard';
 import Calculations from"../calculations/calculation";
 import SignUp from '../signUp/signup';
 import Login from '../Login/Logins'
@@ -13,7 +13,7 @@ import Expertise from '../expertise/expertise';
 import Products from '../products/products';
 import ScrollToTop from '../scroll';
 import {useSelector, useDispatch} from "react-redux";
-import {userName,userAdd} from "../../redux/actions/index"
+import {userAdd} from "../../redux/actions/index"
 
 
 function Header(){
@@ -63,12 +63,15 @@ function Header(){
       <NavLink className="mob_a" to='/Contact'onClick={handleClick}>Contact </NavLink>
       </div>
       <div className='SignUP-SignIN'>
-      <NavLink  to='/signup' className="signUp_link" onClick={()=>{dispatch(userAdd(false))}} >{useradd?<span className='login-logout'>Logout</span>:<span className='login-logout'>Sign Up</span>}</NavLink>
+      <NavLink  to='/signup' className="signUp_link" onClick={()=>{dispatch(userAdd(false))}} >{useradd?<span className='login-logout'>Logout</span>:<span className='login-logout'>SignUp</span>}</NavLink>
       {/* <NavLink  to='/login' className="signUp_link" >{useradd?<span className='User_Avatar'>{Uname.toUpperCase().slice(0,1)}</span>:<span className='login-logout'>Log In</span>}</NavLink> */}
-      {useradd?<span className='User_Avatar'>{Uname.toUpperCase().slice(0,1)}</span>:<NavLink  to='/login' className="signUp_link" ><span className='login-logout'>Log In</span></NavLink> }
+      {/* ====== just uncomment to see login button and remove the line below it */}
+      {/* {useradd?<span className='User_Avatar'>{Uname.toUpperCase().slice(0,1)}</span>:<NavLink  to='/login' className="signUp_link" ><span className='login-logout'>LogIn</span></NavLink> } */}
+      {useradd?<span className='User_Avatar'>{Uname.toUpperCase().slice(0,1)}</span>:null }
         </div>
      
       </div>
+     
     
       <div className="navbar_responsive_btn" onClick={handleClick} >{click?<div className='three_lines'><hr/><hr/><hr/></div>:<div className='cross_lines'><hr className='cross_1'/><hr className='cross_2'/></div>}</div>
 
@@ -83,16 +86,13 @@ function Header(){
       <Route path="/Contact" element={<Contact />}></Route>
       <Route path="/team" element={<Partners />}></Route>
       <Route path="/services" element={<Services />}></Route>
-      <Route path="/dashboard" element={<DashBoard />}></Route>
+      <Route path="/dashboard" element={<Dashboard />}></Route>
       <Route path="/calculator" element={<Calculations />}></Route>
       <Route path="/expertise" element={<Expertise />}></Route>
       <Route path="/signup" element={<SignUp />}></Route>
       <Route path="/login" element={<Login />}></Route>
       <Route path="/:value" element={<AnyPage />}></Route>
       </Routes>
-     
-    
-    
      </Router>
     )
 }

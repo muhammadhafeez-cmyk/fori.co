@@ -5,9 +5,11 @@
 .calculations_box1{
     padding: 3rem 0rem 3rem 0rem;
 }
+
 .calculations_box1>center>h1{
     font-weight: bold;
     font-size: 2rem;
+    color:#808080;
 }
 .calculations_box1>center>p{
     font-weight: lighter;
@@ -15,6 +17,7 @@
     font-size: 1.3rem;
     padding: 1rem;
     margin:0px;
+    color:#808080;
 
 }
 .calculations_box1>center>p>a{

@@ -12,15 +12,11 @@
 }
 
 .footer {
-  padding: 3rem 3rem 6rem 3rem;
+  padding: 3rem 5.87rem 6rem 5.87rem;
   display: grid;
   grid-template-columns: auto auto auto auto 30%;
   justify-content: space-between;
   column-gap: 1rem;
-  background-image: url("./footerBackground.png");
-  background-color: #f5f4f4;
-  /* background: linear-gradient(106deg,  #e0dfdf 121px, #ffffff calc(112px + 2px),transparent 113px),linear-gradient(71.5deg,  #ffffff 252px, #dddddd calc(250px + 1px),#dddbdb 390px, transparent 391px)
-    ,linear-gradient(72.5deg,  #ffffff 400px, #dfdede calc(398px + 1px),#dddcdc 590px, transparent 591px); */
 }
 
 .f_fori_info {
@@ -34,8 +30,11 @@
   padding: 1rem 0px;
 }
 .f_info_icon {
-  font-size: 1rem;
-  color: #e21212;
+  font-size: 1.5rem;
+  color: white;
+  background-color: #e21212;
+  padding: .3rem;
+  border-radius: 1rem;
 }
 .f_text_icon span {
   font-weight: lighter;
@@ -55,6 +54,7 @@
   font-weight: lighter;
   font-size: 1rem;
   color: black;
+  background-color: #F9F9F9;
   /* padding-left: .2rem; */
 }
 .f_name::placeholder {

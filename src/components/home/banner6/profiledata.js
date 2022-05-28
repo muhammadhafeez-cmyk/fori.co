@@ -16,11 +16,6 @@ const team=[
     status:"Company CEO",
     img:"./teamphotos/mustansar.png"
 },
-{
-    id:4,
-    name:"Musstanser Tinauli",
-    status:"Company CEO",
-    img:"./teamphotos/mustansar.png"
-}
+
 ]
 export {team}
