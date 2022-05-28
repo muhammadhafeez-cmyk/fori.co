@@ -179,7 +179,7 @@ function Cla_box4() {
                     <Paper className={classes.root}> 
                     <div className='graphs__container__firstcard'>
                     <div className='graphs__container__fcard_header'>
-                    <h2>Congratulation <span role="img">🎉</span></h2>
+                    <h2>Congratulation <span role="img" aria-label="congrats">🎉</span></h2>
                     <p>Your are helping us in saving the planet by promoting ride sharing </p>
                  
                     </div>
