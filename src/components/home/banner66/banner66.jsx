@@ -5,7 +5,7 @@ import { makeStyles } from '@mui/styles';
 import {BsCheck2Circle} from "react-icons/bs";
 import "./banner66.css"
 function Banner66 (){
-    const data1=["Founded in 2012","Raise $10M + Dollars","Reach over 4M donwloads","24/7 Support"]
+    const data1=["Founded in 2012","Raise $10M + Dollars","Reach over 4M downloads","24/7 Support"]
     const useStyles = makeStyles({
         root: {
           border: 0,
