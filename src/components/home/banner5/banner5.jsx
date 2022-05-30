@@ -39,12 +39,12 @@ function Banner5(){
     function showMore(){setShow(!show)}
 
     const onWheelSlider = debounce((e, ref) => {
-      if (!  sliderRef.current) return;
+      if (!sliderRef.current) return;
   
-      if (e.deltaX > 400) {
+      if (e.deltaX > 200) {
         sliderRef.current.slickNext();
       } else if (e.deltaX < -300) {
-        sliderRef.current.slickPrev();
+        sliderRef.current.slickPrev(); 
       }
     }, 10);
 

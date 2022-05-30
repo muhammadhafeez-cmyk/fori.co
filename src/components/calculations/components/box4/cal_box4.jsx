@@ -61,7 +61,7 @@ function Cla_box4() {
           setNotify({selectCountry:false,kmsValue:false});
         axios({
           method: "POST",
-          url: "http://localhost:2000/api/calculation",
+          url: "http://localhost:3001/api/calculation",
           data: { UserInput: { name:userinput.country, KmsShared:userinput.kms} }
         }).then(response => {
           setrenderGraph(true)
@@ -218,10 +218,6 @@ function Cla_box4() {
             {/* ..........................................4rd graph................................... */}
                 <div className='graphs__container__cards'>
                     <Paper className={classes.root}>
-
-                        
-                      
-
                     <PieChart data={piedata} legend={true} styless={{width:"100%",height: size }}/>
                     </Paper>
                       <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>

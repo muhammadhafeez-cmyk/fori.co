@@ -80,7 +80,7 @@ function SignUp() {
       try {
         axios({
           method: "POST",
-          url: "http://localhost:2000/api/manualsignup",
+          url: "http://localhost:3001/api/manualsignup",
           data: { Userinfo: { name:userData.name,email:userData.email,password:userData.password} }
         }).then(response => {
           dispatch(userName(response.data.name))
@@ -153,7 +153,7 @@ function SignUp() {
 
       axios({
         method: "POST",
-        url: "http://localhost:2000/api/goooglelogin",
+        url: "http://localhost:3001/api/goooglelogin",
         data: { Userinfo: { name, email, password: googleId } }
       }).then(response => {
         dispatch(userName(response.data.name))
