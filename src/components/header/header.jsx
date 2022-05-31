@@ -2,8 +2,8 @@ import React, { useState } from 'react';
 import { BrowserRouter as Router,Route,Routes,useParams,NavLink, Link} from 'react-router-dom';
 import "./header.css"
 import Home from "../home/home";
-import Dashboard from '../dashboard/Dashboard.jsx';
-import Calculations from"../calculations/calculation";
+import Dashboard from '../dashBoard/dashboard.jsx';
+import Calculations from '../calculations/calculation';
 import SignUp from '../signUp/signup';
 import Login from '../Login/Logins'
 import Partners from '../partnerpage/partner';
