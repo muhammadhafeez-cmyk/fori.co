@@ -61,7 +61,7 @@ function Cla_box4() {
           setNotify({selectCountry:false,kmsValue:false});
         axios({
           method: "POST",
-          url: "http://backend.fori.co/api/calculation",
+          url: "https://backend.fori.co/api/calculation",
           data: { UserInput: { name:userinput.country, KmsShared:userinput.kms} }
         }).then(response => {
           setrenderGraph(true)
