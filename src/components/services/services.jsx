@@ -21,7 +21,7 @@ function Services(){
           color: 'white',
           padding: '2rem 2rem',
           width:"100%",
-          height:"25rem",
+          height:"100%",
           // height:show ? "37rem" : "27rem" 
         },
       });

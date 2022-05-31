@@ -124,6 +124,6 @@ background-color: #E12121;
 
   .services_card {
     width: 25rem;
-    height: 27rem;
+    height: auto;
 }
 }
