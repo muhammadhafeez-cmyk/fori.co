@@ -16,28 +16,27 @@ function Services(){
         root: {
           backgroundColor: "#f7f7f7",
           border: 0,
-          borderRadius: "1rem",
+          borderRadius: "2rem",
           boxShadow: '0 3px 5px 2px lightgrey',
           color: 'white',
-          padding: '2rem 1rem',
-        
+          padding: '2rem 2rem',
           width:"100%",
-          height:"100%"
+          height:"100%",
           // height:show ? "37rem" : "27rem" 
         },
       });
   
       const classes = useStyles();
     const data1=[
-        {img:"Group47.png" ,h:"Backend Development",p:"Fori creates systems where web applications' 'behind-the-scenes' functionality is handled by backend development languages developed by the Fori Team. Our software links the web to a database, handles user connections, and runs the web application"},
+        {img:"Group47.png" ,h:"Backend Development",p:"Fori creates systems where web applications' 'behind-the-scenes' functionality is handled by backend development languages developed by the Fori Team. Our software links the web to a database, handles user connections, and runs the web application. To deliver the final result to the end user, Fori backend development collaborates with development of applications."},
         {img:"Group46.png" ,h:"Mobility Solutions",p:"Business mobility solutions will help your business to rapidly enhance management through mobile devices with improved security and data accuracy. It will take your business to a whole new generation of technology."},
-        {img:"Group45.png" ,h:"Cloud Services",p:"The transfer of user data from front-end clients (e.g., users' servers, tablets, desktops, laptops—anything on the users' end), across the internet, to the provider's systems, and back is made easier with Fori cloud services."},
-        {img:"Group44.png" ,h:"Bluetooth Integration",p:"Fori enables Bluetooth integration, including network stacks, which allows a device to exchange data wirelessly with other Bluetooth devices. Fori develops frameworks that allow users to access Bluetooth features via Bluetooth APIs."},
-        {img:"Group43.png" ,h:"CO2 Dash Board",p:"Fori is a leading in the path of sustainable management technologies. We provide a one stop solution for all emissions related data management. Our dashboards help in environment friendly decision making for teams across different industries."}
+        {img:"Group45.png" ,h:"Cloud Services",p:"The transfer of user data from front-end clients (e.g., users' servers, tablets, desktops, laptops—anything on the users' end), across the internet, to the provider's systems, and back is made easier with Fori cloud services. Our cloud services encourage the development of cloud-native apps and the flexibility of cloud working. Users who use our cloud services only need a computer, an operating system, and internet access."},
+        {img:"Group44.png" ,h:"Bluetooth Integration",p:"Fori enables Bluetooth integration, including network stacks, which allows a device to exchange data wirelessly with other Bluetooth devices. Fori develops frameworks that allow users to access Bluetooth features via Bluetooth APIs. Our APIs enable programmes to connect to other Bluetooth devices, allowing for point-to-point and multipoint wireless communication."},
+        {img:"Group43.png" ,h:"CO2 Dash Board",p:"Fori is a leading in the path of sustainable management technologies. We provide a one stop solution for all emissions related data management. Our dashboards help in environment friendly decision making for teams across different industries. Our dashboards provide strategic insights into the emissions of an entity which help in meeting regulatory and moral standards."}
       ]
       const data=[
-          {h:"Happier Customers",img:"Group42.png",p:"Fori has achieved an excellent level of loyalty and satisfaction from our customers who experienced our product and worked with our team. This was made sure by meeting the needs of customers regularly every time all the time."},
-          {h:"Faster Growth",img:"Group41.png",p:"Fori offers a variety of services that have aided in our rapid expansion. Our team ensured that our clients' demands were met by offering the greatest possible service, which aided our company's rapid growth."},
+          {h:"Happier Customers",img:"Group42.png",p:"Fori has achieved an excellent level of loyalty and satisfaction from our customers who experienced our product and worked with our team. This was made sure by meeting the needs of customers regularly every time all the time"},
+          {h:"Faster Growth",img:"Group41.png",p:"Fori offers a variety of services that have aided in our rapid expansion. Our team ensured that our clients' demands were met by offering the greatest possible service, which aided our company's rapid growth"},
           {h:"Connected Workflow",img:"Group40.png",p:"At Fori we understand that connections make a difference. That is why we design systems which connect processes, people, platforms, or all the above, and it’s the act of connection that improves outcomes for the partners who work with us."}
         ]
       const settings = {
@@ -51,6 +50,8 @@ function Services(){
       slidesToScroll: 1,
       initialSlide: 1,
       variableWidth: true, 
+      autoplay:true,
+      autoplaySpeed:1500,
       responsive: [
         {
           breakpoint: 930,

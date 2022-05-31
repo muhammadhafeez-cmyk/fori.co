@@ -24,7 +24,7 @@ function Banner5(){
         boxShadow: '0 3px 5px 2px lightgrey',
         color: 'white',
         padding: '2rem 1rem',
-        height:show ? "37rem" : "28rem" ,
+        height:show ? "auto" : "28rem" ,
 
 
       },
@@ -39,12 +39,12 @@ function Banner5(){
     function showMore(){setShow(!show)}
 
     const onWheelSlider = debounce((e, ref) => {
-      if (!sliderRef.current) return;
+      if (!  sliderRef.current) return;
   
-      if (e.deltaX > 200) {
+      if (e.deltaX > 400) {
         sliderRef.current.slickNext();
       } else if (e.deltaX < -300) {
-        sliderRef.current.slickPrev(); 
+        sliderRef.current.slickPrev();
       }
     }, 10);
 
@@ -104,7 +104,7 @@ function Banner5(){
                 <p className="b5_para">We accelerate startups by rapid designing, development & deployment
                   of end-end technologies for impact focused startups. Fori also provides digital transformations
                   and creates sustainable, smarter, and safer communities. If you are looking for a fully outsourced team,
-                  Fori has you covered
+                  Fori has you covered.
                 </p>
                 <div onWheel={onWheelSlider}>
                 <Slider {...settings}  ref={sliderRef}>
