@@ -9,7 +9,7 @@ function Banner6(){
                 <center>
                 <h1 className="b6_heading">Our Awesome Team</h1>
                 <p className="b6_para">
-Our inspiring and creative team draws on board experience and networks to create the most powerful outcomes for our clients.
+                Our inspiring and creative team draws on board experience and networks to create the most powerful outcomes for our clients.
 </p>
                 </center>
                 <div className="b6_info">

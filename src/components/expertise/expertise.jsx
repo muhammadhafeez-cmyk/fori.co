@@ -31,10 +31,7 @@ return(
 
     <h1 className="expertise_main_heading">Our Expertise</h1>
     <div className="p_div">
-        <p className="expertise_main_para">We accelerate startups by rapid designing,
-     development & deployment of end-end technologies for impact focused startups.
-      Fori also provides digital transformations and creates sustainable, smarter, and safer communities.
-       If you are looking for a fully outsourced team, Fori has you covered. 
+        <p className="expertise_main_para">We  accelerate startups by rapid designing, developing & deploying end-end technologies for impact-focused startups. Fori also provides digital transformations and creates sustainable, smarter, and safer communities. If you are looking for a fully outsourced team, Fori has you covered. 
 
         </p>
     </div>
