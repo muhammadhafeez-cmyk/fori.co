@@ -3,8 +3,7 @@ import axios from "axios";
 import Linegraph from '../linechart/linegraph_bottom';
 import PieChart from "../piechart/piechart";
 import BarChart from "../barchart/barchart"
-import {Paper} from '@material-ui/core';
-import { makeStyles } from '@mui/styles';
+
 import "./cal_box4.css";
 var perYearsaving;
 
@@ -105,23 +104,6 @@ function Cla_box4() {
     // },true);
       
     })
-    // ..............................................paper styles....................
-
-    const useStyles = makeStyles({
-      root: {
-        backgroundColor: "#f7f7f7",
-        border: 0,
-        borderRadius: "5rem",
-        boxShadow: '0 3px 5px 2px lightgrey',
-        color: 'white',
-        padding: '2rem 2rem',
-        width:"100%",
-        height:"100%"
-      },
-    });
-    const classes = useStyles();
-
-  //   .................................................................................
   // ..........................................piechart data........................................................
  
                       
@@ -177,30 +159,30 @@ function Cla_box4() {
             
             {/* ....................................first graph........................... */}
                 <div className='graphs__container__cards'>
-                    <Paper className={classes.root}> 
+                    <div className='paperCard'> 
                     <div className='graphs__container__firstcard'>
                     <div className='graphs__container__fcard_header'>
                     <h2>Congratulation <span role="img" aria-label="congrats">🎉</span></h2>
                     <p>Your are helping us in saving the planet by promoting ride sharing </p>
-                 
-                    </div>
                     <h5>Your contribution towards the green planet with this ride is</h5>
+
+                    </div>
                     <div className='graphs__container__fcard'>
                       <div className='graphs__container__fcard__childs'>{tressData} trees are relaxed</div>
                       <div className='graphs__container__fcard__childs'>{Number (perDaysaving*1000).toFixed(2)} gram of Carbondioxide saved</div>
                       <div className='graphs__container__fcard__childs'>{Number(fuelSaved).toFixed(2)} liter of fuel saved</div>
                     </div>
                     </div>
-                    </Paper>
-                      <p className='graph_para'>you saved {perDaysaving} Kg . Delectus atque odit officiis placeat ipsam nihil vero, necessitatibus dolorem debitis. Sapiente esse dolorum quae et atque veritatis magnam? Commodi, deserunt excepturi.</p>
+                    </div>
+                      <p className='graph_para'>Delectus atque odit officiis Delectus atque odit officiis placeat ipsam nihil vero, necessitatibus dolorem debitis. Sapiente esse dolorum quae et atque veritatis magnam? Commodi, deserunt excepturi.</p>
                 </div>
 
 
             {/* ....................................2nd graph (piechart).................................. */}
                 <div className='graphs__container__cards'>
-                    <Paper className={classes.root}>
+                <div className='paperCard'>
                     <Linegraph data={dataY}/>
-                    </Paper>
+                    </div>
                       <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
                 </div>
 
@@ -208,9 +190,10 @@ function Cla_box4() {
 
             {/* ......................................3rd graph................................... */}
                 <div className='graphs__container__cards'>
-                    <Paper className={classes.root}>
+                <div className='paperCard'>
+
                       <BarChart data={tressData}/>
-                    </Paper>
+                      </div>
                       <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
                 </div>
 
@@ -218,10 +201,10 @@ function Cla_box4() {
 
             {/* ..........................................4rd graph................................... */}
                 <div className='graphs__container__cards'>
-                    <Paper className={classes.root}>
+                <div className='paperCard'>
                       
                     <PieChart data={piedata} legend={true} styless={{width:"100%",height: size }} innerRadius={"45%"} outerRadius={"65%"} cornerRadius={3}/>
-                    </Paper>
+                    </div>
                       <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
                 </div>
             {/*...........................................4rd graph end here.............................  */}
