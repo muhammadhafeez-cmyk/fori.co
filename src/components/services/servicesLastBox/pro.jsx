@@ -9,7 +9,7 @@ function Pro(){
             </div>
             <div className="pro_box2">
                 <h1 style={{color:'white', fontWeight:"bold" }}>Professional who works to help with your business.</h1>
-                <p className="pro_box2_p">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, </p>
+                <p className="pro_box2_p">Do you need assistance or a mentor in your business?  Fori can be an excellent enlistment option for a variety of reasons. Using Fori's expertise in technology and beyond for business mentoring can help you save time and put your mind at ease. </p>
             </div>
            </div>
 
