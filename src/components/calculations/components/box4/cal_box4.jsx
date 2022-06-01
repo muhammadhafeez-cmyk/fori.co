@@ -219,7 +219,7 @@ function Cla_box4() {
                 <div className='graphs__container__cards'>
                     <Paper className={classes.root}>
                       
-                    <PieChart data={piedata} legend={true} styless={{width:"100%",height: size }} innerRadius={90} outerRadius={125} cornerRadius={5}/>
+                    <PieChart data={piedata} legend={true} styless={{width:"100%",height: size }} innerRadius={"45%"} outerRadius={"65%"} cornerRadius={5}/>
                     </Paper>
                       <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
                 </div>

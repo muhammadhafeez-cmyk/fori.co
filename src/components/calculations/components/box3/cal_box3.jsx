@@ -51,7 +51,7 @@ function Cal_box3() {
         <h1>Each shared EV reduce 15 private cars. In 2020 <a href='https://www.fueleconomy.gov/' target="_blank" rel="noopener noreferrer">Private cars contributed 41%</a> to the Transport sector <CO/></h1>
          <div className="b3_b4_img">
           <>
-         <Piechart data={data} legend={false} styless={{width:"50%",height:230}} innerRadius={50} outerRadius={80} cornerRadius={4}/>
+         <Piechart data={data} legend={false} styless={{width:"50%",height:230}} innerRadius={"50%"} outerRadius={"80%"} cornerRadius={4}/>
         <ul className='b3_b4_ul'>
         {data.map((obj,index)=>{
           const color=obj.color;
