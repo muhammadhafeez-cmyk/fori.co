@@ -197,7 +197,7 @@ function SignUp() {
             </div>
             {/* <label htmlFor="email" className="form-Labels">Email</label> */}
             <div>
-            <input type="text" placeholder="Enter Email" name="email" required className="signup_input_box" value={userData.email} onChange={userInfo} autoComplete="on" />
+            <input type="text" inputMode="email" placeholder="Enter Email" name="email" required className="signup_input_box" value={userData.email} onChange={userInfo} autoComplete="on" />
             {validate.email ? <p style={{ color: "red", fontSize: "0.7rem" }} >"Valid email(example@abc.com) is required"</p> : null}
             {alreadyEmail ? null : <p style={{ color: "red", fontSize: "0.7rem" }} >"Already Registered. Please Login"</p>}
             </div>

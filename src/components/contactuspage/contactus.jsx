@@ -63,7 +63,7 @@ import Footer from '../footer/footer';
               <h1 className='contact_get'>Get in Touch</h1>
               <form ref={form} onSubmit={sendEmail} className="contact_box2_form">
              <input type="text" name="name"  id="name"placeholder="Name" className="contact_box2_input" value={input.name} onChange={message} />
-            <input type="email" name="email" id="email" placeholder="Your Email" className="contact_box2_input " value={input.email} onChange={message}/>
+            <input type="email"inputMode='email' name="email" id="email" placeholder="Your Email" className="contact_box2_input " value={input.email} onChange={message}/>
             <input type="text" name="subject" id="subject" placeholder="Subject" className="contact_box2_input" value={input.subject} onChange={message}/>
             <textarea id="message" name="message" rows="3" cols="12" placeholder="Enter your message here" className="contact_message_box" value={input.message} onChange={message}></textarea>
             {received? <span style={{fontSize:"1rem", fontWeight:"lighter", textAlign:'center', paddingTop:"1rem"}}>Your message is received! </span>: null}

@@ -57,7 +57,14 @@ export default class Example extends PureComponent {
         >
           <XAxis dataKey="name" scale="point" padding={{ left: 10, right: 10 }} />
           <YAxis
-           label={{ value: 'Numer of trees saved', angle: -90, position: 'insideLeft' ,textAnchor: 'middle' ,stroke:"transparent" ,strokeWidth:1}}
+           type='number'
+           tick={{ fontSize: '10px' }}
+           // tickCount={15}
+           // domain={[0, dataMax => Math.ceil(Number(dataMax) / 10000) * 10000]}
+           // tickFormatter={tick => `${Math.floor(tick).toLocaleString('pt-BR')}`}
+           tickMargin={15}
+           unit=' trees'
+          //  label={{ value: 'Numer of trees saved', angle: -90, position: 'insideLeft' ,textAnchor: 'middle' ,stroke:"transparent" ,strokeWidth:1}}
             />
           <Tooltip />
           <Legend iconSize={'0.5rem'} iconType={'circle'}/>

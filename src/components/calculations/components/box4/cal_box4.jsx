@@ -3,8 +3,7 @@ import axios from "axios";
 import Linegraph from '../linechart/linegraph_bottom';
 import PieChart from "../piechart/piechart";
 import BarChart from "../barchart/barchart"
-import {Paper} from '@material-ui/core';
-import { makeStyles } from '@mui/styles';
+
 import "./cal_box4.css";
 var perYearsaving;
 
@@ -67,6 +66,7 @@ function Cla_box4() {
           setrenderGraph(true)
           setPerdaysaving(response.data.data.perDaySaving)
           console.log(response.data.data)
+          console.log(userinput.kms)
            setpiedata([
             { name: 'Diesel Cars %', value: response.data.data.d,color:"#e12121"},
             { name: 'Petrol Cars %', value: response.data.data.p,color:"#f87b66"},
@@ -104,23 +104,6 @@ function Cla_box4() {
     // },true);
       
     })
-    // ..............................................paper styles....................
-
-    const useStyles = makeStyles({
-      root: {
-        backgroundColor: "#f7f7f7",
-        border: 0,
-        borderRadius: "5rem",
-        boxShadow: '0 3px 5px 2px lightgrey',
-        color: 'white',
-        padding: '2rem 2rem',
-        width:"100%",
-        height:"100%"
-      },
-    });
-    const classes = useStyles();
-
-  //   .................................................................................
   // ..........................................piechart data........................................................
  
                       
@@ -161,7 +144,7 @@ function Cla_box4() {
           <div className="kmsshared">
               <h4>Enter Daily Shared Kms! </h4>
               {notify.kmsValue?<p className='notify2'>*required feild</p>:null}
-              <input type="kms" name="kms" id="kms" placeholder={notify.kmsValue?"*required feild":null} className="f_name" value={userinput.kms} onChange={userData} />
+              <input type="number" inputMode="decimal" step="any" name="kms" id="kms" placeholder={notify.kmsValue?"*required feild":null} className="f_name" value={userinput.kms} onChange={userData} />
           </div>
           </div>
           <button type="submit" className='primary_btn'>Calculate Your Impact</button>
@@ -176,30 +159,30 @@ function Cla_box4() {
             
             {/* ....................................first graph........................... */}
                 <div className='graphs__container__cards'>
-                    <Paper className={classes.root}> 
+                    <div className='paperCard'> 
                     <div className='graphs__container__firstcard'>
                     <div className='graphs__container__fcard_header'>
                     <h2>Congratulation <span role="img" aria-label="congrats">🎉</span></h2>
                     <p>Your are helping us in saving the planet by promoting ride sharing </p>
-                 
-                    </div>
                     <h5>Your contribution towards the green planet with this ride is</h5>
+
+                    </div>
                     <div className='graphs__container__fcard'>
                       <div className='graphs__container__fcard__childs'>{tressData} trees are relaxed</div>
-                      <div className='graphs__container__fcard__childs'>{(perDaysaving*1000).toFixed(2)} gram of Carbondioxide saved</div>
-                      <div className='graphs__container__fcard__childs'>{fuelSaved.toFixed(2)} liter of fuel saved</div>
+                      <div className='graphs__container__fcard__childs'>{Number (perDaysaving*1000).toFixed(2)} gram of Carbondioxide saved</div>
+                      <div className='graphs__container__fcard__childs'>{Number(fuelSaved).toFixed(2)} liter of fuel saved</div>
                     </div>
                     </div>
-                    </Paper>
-                      <p className='graph_para'>you saved {perDaysaving} Kg . Delectus atque odit officiis placeat ipsam nihil vero, necessitatibus dolorem debitis. Sapiente esse dolorum quae et atque veritatis magnam? Commodi, deserunt excepturi.</p>
+                    </div>
+                      <p className='graph_para'>Delectus atque odit officiis Delectus atque odit officiis placeat ipsam nihil vero, necessitatibus dolorem debitis. Sapiente esse dolorum quae et atque veritatis magnam? Commodi, deserunt excepturi.</p>
                 </div>
 
 
             {/* ....................................2nd graph (piechart).................................. */}
                 <div className='graphs__container__cards'>
-                    <Paper className={classes.root}>
+                <div className='paperCard'>
                     <Linegraph data={dataY}/>
-                    </Paper>
+                    </div>
                       <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
                 </div>
 
@@ -207,9 +190,10 @@ function Cla_box4() {
 
             {/* ......................................3rd graph................................... */}
                 <div className='graphs__container__cards'>
-                    <Paper className={classes.root}>
+                <div className='paperCard'>
+
                       <BarChart data={tressData}/>
-                    </Paper>
+                      </div>
                       <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
                 </div>
 
@@ -217,10 +201,10 @@ function Cla_box4() {
 
             {/* ..........................................4rd graph................................... */}
                 <div className='graphs__container__cards'>
-                    <Paper className={classes.root}>
+                <div className='paperCard'>
                       
-                    <PieChart data={piedata} legend={true} styless={{width:"100%",height: size }} innerRadius={90} outerRadius={125} cornerRadius={5}/>
-                    </Paper>
+                    <PieChart data={piedata} legend={true} styless={{width:"100%",height: size }} innerRadius={"45%"} outerRadius={"65%"} cornerRadius={3}/>
+                    </div>
                       <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
                 </div>
             {/*...........................................4rd graph end here.............................  */}
