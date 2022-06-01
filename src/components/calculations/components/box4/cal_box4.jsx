@@ -161,7 +161,7 @@ function Cla_box4() {
           <div className="kmsshared">
               <h4>Enter Daily Shared Kms! </h4>
               {notify.kmsValue?<p className='notify2'>*required feild</p>:null}
-              <input type="kms" name="kms" id="kms" placeholder={notify.kmsValue?"*required feild":null} className="f_name" value={userinput.kms} onChange={userData} />
+              <input type="number" inputMode="decimal" name="kms" id="kms" placeholder={notify.kmsValue?"*required feild":null} className="f_name" value={userinput.kms} onChange={userData} />
           </div>
           </div>
           <button type="submit" className='primary_btn'>Calculate Your Impact</button>
