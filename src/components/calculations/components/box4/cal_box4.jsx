@@ -67,6 +67,7 @@ function Cla_box4() {
           setrenderGraph(true)
           setPerdaysaving(response.data.data.perDaySaving)
           console.log(response.data.data)
+          console.log(userinput.kms)
            setpiedata([
             { name: 'Diesel Cars %', value: response.data.data.d,color:"#e12121"},
             { name: 'Petrol Cars %', value: response.data.data.p,color:"#f87b66"},
@@ -161,7 +162,7 @@ function Cla_box4() {
           <div className="kmsshared">
               <h4>Enter Daily Shared Kms! </h4>
               {notify.kmsValue?<p className='notify2'>*required feild</p>:null}
-              <input type="number" inputMode="decimal" name="kms" id="kms" placeholder={notify.kmsValue?"*required feild":null} className="f_name" value={userinput.kms} onChange={userData} />
+              <input type="number" inputMode="decimal" step="any" name="kms" id="kms" placeholder={notify.kmsValue?"*required feild":null} className="f_name" value={userinput.kms} onChange={userData} />
           </div>
           </div>
           <button type="submit" className='primary_btn'>Calculate Your Impact</button>
@@ -186,8 +187,8 @@ function Cla_box4() {
                     <h5>Your contribution towards the green planet with this ride is</h5>
                     <div className='graphs__container__fcard'>
                       <div className='graphs__container__fcard__childs'>{tressData} trees are relaxed</div>
-                      <div className='graphs__container__fcard__childs'>{(perDaysaving*1000).toFixed(2)} gram of Carbondioxide saved</div>
-                      <div className='graphs__container__fcard__childs'>{fuelSaved.toFixed(2)} liter of fuel saved</div>
+                      <div className='graphs__container__fcard__childs'>{Number (perDaysaving*1000).toFixed(2)} gram of Carbondioxide saved</div>
+                      <div className='graphs__container__fcard__childs'>{Number(fuelSaved).toFixed(2)} liter of fuel saved</div>
                     </div>
                     </div>
                     </Paper>
@@ -219,7 +220,7 @@ function Cla_box4() {
                 <div className='graphs__container__cards'>
                     <Paper className={classes.root}>
                       
-                    <PieChart data={piedata} legend={true} styless={{width:"100%",height: size }} innerRadius={"45%"} outerRadius={"65%"} cornerRadius={5}/>
+                    <PieChart data={piedata} legend={true} styless={{width:"100%",height: size }} innerRadius={"45%"} outerRadius={"65%"} cornerRadius={3}/>
                     </Paper>
                       <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
                 </div>
