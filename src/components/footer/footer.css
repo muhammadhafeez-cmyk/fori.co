@@ -12,7 +12,7 @@
 }
 
 .footer {
-  padding: 3rem 5.87rem 6rem 5.87rem;
+  padding: 3rem 5.87rem 4rem 5.87rem;
   display: grid;
   grid-template-columns: auto auto auto auto 30%;
   justify-content: space-between;
@@ -67,12 +67,12 @@
 .f_form {
   display: flex;
   flex-direction: column;
+  gap:0.5rem;
 }
 
 .f_name {
   padding: 0.8rem;
-  margin: 0.2rem;
-  border: 0.1rem solid white;
+  border: 0.1rem solid lightgray;
   border-radius: 0.6rem;
   font-weight: lighter;
   font-size: 1rem;
