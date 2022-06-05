@@ -24,7 +24,7 @@ function Banner5(){
         boxShadow: '0 3px 5px 2px lightgrey',
         color: 'white',
         padding: '2rem 2.5rem',
-        height:show ? "auto" : "28rem" ,
+        height:show ? "42rem" : "28rem" ,
 
 
       },
