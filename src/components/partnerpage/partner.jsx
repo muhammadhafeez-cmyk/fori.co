@@ -16,7 +16,7 @@ function Partners() {
                 </div>
                 </div>
 
-                <p className="b6_para partner_team_box-p">At Fori we aim to produce technologies which are sustainable and responsible. Our aim is to help create a future where solutions to some of the greatest challenges faced by humanity like climate change and pollution are tackled with the help of smart tech. Our team </p>
+                <p className="b6_para partner_team_box-p">Fori assists industry and geeks in gaining new knowledge, skills, and information about the market's various industries. These entities can discover new opportunities in the education tech market, learn about avenues of exploration where there will be scope for development in the coming years, and make informed decisions for themselves by participating in the industries' creation, development, and promotion. They can ensure a sustainable future for individuals, corporations, and the world as a whole by capitalizing on our technology, data, and insights.</p>
                 </div>
 
                 <div className="partner_new_img">

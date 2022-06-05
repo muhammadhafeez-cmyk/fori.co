@@ -23,8 +23,8 @@ function Banner5(){
         borderRadius: "1rem",
         boxShadow: '0 3px 5px 2px lightgrey',
         color: 'white',
-        padding: '2rem 1rem',
-        height:show ? "auto" : "28rem" ,
+        padding: '2rem 2.5rem',
+        height:show ? "42rem" : "28rem" ,
 
 
       },
@@ -117,8 +117,8 @@ function Banner5(){
                         <div className="b5_Card_img">
                            <img  src={require("./iconsimg/"+item.img1)} alt="img" />
                         </div>
-                    {item.p1.length<=200?<p className="b5_Card_para">{item.p1}</p>:
-                    <><p className="b5_Card_para">{show?item.p1:item.p1.substring(0, 200)} <button className="b5_Card_showBtn" onClick={showMore}>{show?"....Show less":"...Read More"}</button></p>
+                    {item.p1.length<=150?<p className="b5_Card_para">{item.p1}</p>:
+                    <><p className="b5_Card_para">{show?item.p1:item.p1.substring(0, 150)} <button className="b5_Card_showBtn" onClick={showMore}>{show?"....Show less":"...Read More"}</button></p>
                    </>}
                     </div>
                 </Paper>

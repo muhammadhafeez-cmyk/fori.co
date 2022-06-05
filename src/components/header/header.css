@@ -120,9 +120,18 @@ body{
 .signUp_link.active {
   border-bottom: 0px
 }
-.login-logout {
-  font-size: 1rem;
+
+.logout {
+
+  position: static;
+  font-size: 1.3rem;
+  
 }
+.login-logout {
+  font-size: 1.3rem;
+  margin-right:1rem;
+}
+
 .navbar_responsive_btn {
   display: none;
 }
@@ -130,8 +139,6 @@ body{
 /* just uncomment this class and comment the same classs below to turn on the already good in shape login button */
 .SignUP-SignIN{
   display: flex;
-  /* grid-template-columns: 1fr 1fr ; */
-  gap: 1.3rem;
   align-items: center;
   justify-content: space-around;
   

@@ -39,16 +39,7 @@ function Banner66 (){
             </Paper>
             </div>
             <div className='b66_paraBtn'>
-            <p className='b66_para'> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-             dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-               cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur
-                adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                 exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
-                  velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-                   deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
-                   cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consecteturt
-                    ut labore et dolore magna aliqua. </p>
+            <p className='b66_para'>Fori Inc, founded in 2008, has steadily grown into a tech growth aid. Fori has been at the forefront of innovation and market development, from enabling the masses to get quick jobs to assisting startups to gain a foothold in the massively competitive tech industry. Fori is proud to have a rapporteur of highly successful startups in all major Asian, European, and North American markets. Our global presence is reflected in our uniquely dynamic team, which takes on difficult tasks. We are financially secure and technologically prepared to meet the challenges of the future. Our strength stems from our conviction that diverse perspectives combined with focused approaches to technology can address the critical issue of sustainability and smart growth.</p>
             {/* <button className='dashBoard_link'>Learn More</button> */}
             </div>
         </div>

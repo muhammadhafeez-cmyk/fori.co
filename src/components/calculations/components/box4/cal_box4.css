@@ -57,7 +57,7 @@
     /* padding-bottom:0.7rem; */
     height:4rem;
 }
-.kmsshared>input{
+.kmsshared input{
     border:1px solid lightgray;
     border-radius: 1rem;
     padding: .5rem 3rem;
@@ -94,11 +94,11 @@
 
 }
 
-.b4_b1_left>button {
+/* .b4_b1_left>button {
     display: inline-block;
     background-color: #e21212;
     color: white;
-    /* border-radius: 1rem; */
+    border-radius: 1rem;
     border: white;
     box-shadow: 0px 0.1rem lightgrey;
     text-align: center;
@@ -109,16 +109,16 @@
     cursor: pointer;
     -webkit-transition: all ease-in-out 300ms;
     transition: all ease-in-out 300ms;
-    }
+    } */
     .b_box2{
         text-align: justify;
         padding-left: 2rem;
     }
-.b4_b1_left>button:hover {
+/* .b4_b1_left>button:hover {
     box-shadow: 0px 37px 20px -20px rgba(0, 0, 0, 0.2);
     -webkit-transform: translate(0px, -10px) scale(1);
     transform: translate(0px, -10px) scale(1);
-}
+} */
 
   /* .b4_b1_left>button:hover {
     color: rgb(231, 232, 233);

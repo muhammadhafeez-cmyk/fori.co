@@ -63,7 +63,7 @@ function Header(){
       <NavLink className="mob_a" to='/Contact'onClick={handleClick}>Contact </NavLink>
       </div>
       <div className='SignUP-SignIN'>
-      <NavLink  to='/signup' className="signUp_link" onClick={()=>{dispatch(userAdd(false))}} >{useradd?<span className='login-logout'>Logout</span>:<span className='login-logout'>SignUp</span>}</NavLink>
+      <NavLink  to='/signup' className="signUp_link" onClick={()=>{dispatch(userAdd(false))}} >{useradd?<span className='login-logout'>Logout</span>:<span className='logout'>SignUp</span>}</NavLink>
       {/* <NavLink  to='/login' className="signUp_link" >{useradd?<span className='User_Avatar'>{Uname.toUpperCase().slice(0,1)}</span>:<span className='login-logout'>Log In</span>}</NavLink> */}
       {/* ====== just uncomment to see login button and remove the line below it */}
       {/* {useradd?<span className='User_Avatar'>{Uname.toUpperCase().slice(0,1)}</span>:<NavLink  to='/login' className="signUp_link" ><span className='login-logout'>LogIn</span></NavLink> } */}

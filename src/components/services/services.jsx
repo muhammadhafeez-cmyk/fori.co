@@ -91,10 +91,7 @@ function Services(){
         <img className='services_img'src={require("./imgs/Group30.png")} alt="img"/>
         </div>
         </div>
-        <p className='services_top_para'>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates fugit ad suscipit laudantium, 
-            maxime earum quo tempora expli Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates fugit ad suscipit laudantium, 
-            maxime earum quo tempora expliLorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates fugit ad suscipit laudantium, 
-            maxime earum quo tempora explieum! Doloremque, perspiciatis in.</p>
+        <p className='services_top_para'>At Fori we aim to produce technologies which are sustainable and responsible. Our aim is to help create a future where solutions to some of the greatest challenges faced by humanity like climate change and pollution are tackled with the help of smart tech.</p>
         </center>
         <div className='services_cards_box'>
         {data1.map((item,index)=>{
