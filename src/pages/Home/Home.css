@@ -1,0 +1,36 @@
+body{
+    overscroll-behavior: contain;
+    overscroll-behavior-y: contain;
+}
+
+.scroller {
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+    
+    scroll-snap-type: y mandatory;
+
+      
+}
+
+.viewSpan{
+    font-size: 0.06px;
+    color:transparent;
+    /* display: none; */
+    position: relative;
+    bottom:50%;
+    right: 0%;
+    color: wheat;   
+    z-index: 3;
+
+}
+
+.scroller section {
+    height: 100vh;
+    scroll-snap-align: start;
+
+}
+
+body{
+    height: 100vh;
+}

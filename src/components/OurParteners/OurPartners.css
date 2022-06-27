@@ -1,0 +1,109 @@
+.Partner_section{
+    /* background-color:rgb(14,17,56); */
+    background: linear-gradient(151deg,#5d4157 10%, rgb(14,17,56) 73%);
+
+}
+.Partner_controller{
+    position: absolute;
+  Top:20%;
+  left: 20%;
+  right: 10%;
+}
+.Partners-Cards-Parent{
+    display:flex;
+    flex-wrap:wrap;
+    gap:2rem;
+    margin-top: 3rem;
+}
+.Partner-card{
+    width:8rem;
+    border-radius:1rem;
+    padding:0.5rem 1rem;
+    background-color:white;
+    /* box-shadow:2px 4px 15px 3px rgb(4,244,248); */
+    /* border:1px solid var(--color-btn); */
+
+}
+
+.Partner-card>img{
+    width:50%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width:1050px){
+    .Partner_controller{
+    position: absolute;
+  Top:10%;
+  left: 20%;
+  right: 10%;
+}
+
+}
+
+@media only screen and (max-width: 900px){
+    .Partner_controller{
+    position: absolute;
+  Top:8%;
+  left: 5%;
+  right: 5%;
+}
+.Partners-Cards-Parent{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+    justify-content: center;
+}
+}
+@media only screen and (max-width: 580px){
+    .Partner_controller{
+    position: absolute;
+  Top:8%;
+  left: 10%;
+  right: 10%;
+}
+
+.Partner-card{
+    width:7rem;
+    padding:0.2rem .5rem;
+
+
+}
+}
+@media only screen and (max-width: 400px){
+    .Partner_controller{
+    position: absolute;
+  Top:8%;
+  left: 10%;
+  right: 5%;
+}
+
+.About_Banner_heading{
+  text-align: center;
+}
+}
+@media only screen and (max-width: 320px){
+    .Partner_controller{
+    position: absolute;
+  Top:5%;
+  left: 2%;
+  right: 2%;
+}
+.Partner-card{
+    width:5rem;
+    border-radius:1rem;
+    padding:0rem .5rem;
+
+
+}
+}

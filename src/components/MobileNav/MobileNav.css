@@ -1,0 +1,49 @@
+.floting_Navigation{
+    background: rgba(0,0,0, 0.3);
+    width: max-content;
+    display: block;
+    padding: 0.7rem 1.7rem;
+    z-index: 3;
+    position: fixed;
+    left:50%;
+    bottom: 2%;
+    transform: translate(-50%);
+    display: flex;
+    gap:0.9rem;
+    border-radius: 3rem;
+    backdrop-filter: blur(15px);
+}
+.floting_Navigation a {
+    background: transparent;
+    padding: 0.9rem;
+    border-radius: 50%;
+    display: flex;
+    color:var(--color-text-white);
+    font-size: 1.1rem;
+}
+
+
+.floting_Navigation a:hover {
+background: rgba(0,0,0,0.3);
+}
+
+.floting_Navigation a.active{
+    background: var(--color-text-gray);
+    color: #010101;
+    /* color: var(--color-btn); */
+
+    
+}
+
+
+/* font queries  */
+
+
+@media screen and (max-width:340px) {
+    .floting_Navigation {
+            padding: 0.7rem 1rem;
+    }
+        .floting_Navigation a {
+            font-size: 0.75rem;
+        }
+    }

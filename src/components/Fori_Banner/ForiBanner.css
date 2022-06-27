@@ -1,0 +1,138 @@
+.Top_banner_section{
+    height: 100vh;
+    width: 100vw;
+    background: #1b1d1f;;
+    /* background: rgba(46, 46, 46, 0.6); */
+    /* mix-blend-mode: multiply; */
+    position: relative;
+    object-fit: cover;
+
+    background-image: url('../../assets/bannerHome.png');
+    background-repeat:no-repeat;
+    background-size:cover ;
+    background-attachment:fixed;
+    background-position: top center;
+    background-blend-mode: multiply;
+
+}
+
+#bgvideo {
+    object-fit: cover;
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+.logo_Home{
+    width: 7rem;
+    display: none;
+    z-index: 2;
+    position: absolute;
+    top: 5%;
+    left: 10%;
+}
+
+
+
+.Banner{
+    height: 100vh;
+
+    position: relative;
+
+
+}
+.Banner_heading{
+color: var(--color-text-white);
+position: absolute;
+left: 20%;
+top: 40%;
+right: 20%;
+}
+
+.Banner_heading p{
+margin-top: 1rem;
+}
+
+
+.fall_down{
+    display: flex;
+    gap: 1rem;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 67%;
+    color: var(--color-text-white);
+
+}
+.fall_down button{
+    border: none;
+    background-color: transparent;
+    transition: var(--transition);
+    font-size: 2rem;
+    color: var(--color-text-white);
+    animation: grow 2s linear infinite ;
+    
+}
+
+@keyframes grow {
+    0%{
+        transform: translateY(-5px);
+
+    }
+    25%{
+        transform: translateY(10px);
+
+    }
+    50%{
+        transform: translateY(25px);
+
+    }
+    75%{
+        transform: translateY(10px);
+
+    }
+    100%{
+        transform: translateY(-5px);
+
+    }
+    
+    
+
+}
+.fall_down button:hover{
+    font-size: 3rem;
+
+}
+
+.fall_down p{
+    border: none;
+    font-size: 2rem;
+    background-color: transparent;
+
+}
+
+
+@media only screen and (max-width: 900px){
+    
+    .Banner_heading{
+      position: absolute;
+      left: 10%;
+      top: 20%;
+      right: 10%;
+    }
+    .fall_down{
+        top:75%
+    
+    }
+    .fall_down{
+        margin-top: 2rem;
+        top: 64%;
+    
+    }
+    .logo_Home{
+        display: block;
+      
+    }
+}

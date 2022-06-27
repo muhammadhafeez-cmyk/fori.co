@@ -1,0 +1,63 @@
+
+.Navbar_container{
+    font-weight: 600;
+    position: absolute;
+    width: calc(100vw - 2*5.5rem);
+    left: 5.5rem;
+    top: 0%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    
+
+}
+
+.Navbar{
+    width: 100%;
+    
+    justify-content: space-between;
+}
+
+.logo{
+    width: 7rem;
+}
+
+
+.socials{
+    gap:1.5rem;
+}
+.socials a{
+    width:1rem;
+}
+
+.selected{
+    color: yellow;
+}
+
+.Navbar_left{
+    gap:2.36rem;
+}
+
+.Navbar_right button{
+    background: #EBEBEB;
+border-radius: 25px;
+color: var(--color-text-gray);
+border: none;
+}
+
+.Navbar_right{
+    gap:2.36rem;
+}
+
+
+@media only screen and (max-width: 900px){
+    
+    .Navbar_container{
+      display: none;
+    
+    }
+
+
+}
