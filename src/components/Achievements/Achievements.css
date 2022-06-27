@@ -1,0 +1,192 @@
+.Achievements_section{
+    background: #0f3443;
+    height: 100vh;
+  position: relative;
+
+
+
+
+}
+.Achievements_Banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    height: 65%;
+
+    border-radius: 1rem;
+    background: linear-gradient(#34e89e, #54a98b, #0f3443);
+
+}
+.achievement_section_controller{
+    position: absolute;
+    Top:13%;
+    left: 20%;
+    right: 20%;
+  }
+  .achievement_img{
+    width: 40%;
+
+  }
+.Achievements_Banner>article>img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: .3rem;
+    width: 100%;
+    height: 50%;
+}
+.acheivement_card_descr h5{
+    color: var(--color-text-black);
+}
+.acheivement_card_descr>p{
+    color: gray
+
+}
+
+.acheivement_card_descr>h6{
+    color: rgb(244, 166, 65);
+}
+
+.acheivement_card{
+    width:22%;
+    height: 40vh;
+    /* margin: 1rem; */
+    border:none;
+    background: var(--color-text-white);
+
+    border-radius: 1.3rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    box-shadow: 1px 1px 25px 1px gray;
+
+    
+    
+}
+.acheivement_card_XL{
+    
+    width:22%;
+    height: 40vh;
+    /* margin: 1rem; */
+    border:none;
+    background: var(--color-text-white);
+
+    border-radius: 1.3rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+
+    
+    background-color: rgb(249, 248, 246);
+
+    box-shadow: 1px 1px 25px 1px rgb(157, 154, 154);
+
+    transform: scale(1.2);
+
+
+}
+.acheivement_card_descr{
+    text-align: left;
+    gap:1rem;
+}
+
+@media only screen and (max-width: 1000px){
+
+
+    .achievement_section_controller{
+        position: absolute;
+        Top:10%;
+        left: 5%;
+        right: 5%;
+      }
+    }
+@media only screen and (max-width: 750px){
+
+    .acheivement_card_descr p{
+        display: none;
+}
+
+    .achievement_section_controller{
+        position: absolute;
+        Top:8%;
+        left: 5%;
+        right: 5%;
+      }
+
+
+      .Achievements_Banner{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem;
+        height: 75%;    
+        border-radius: 1rem;
+        background: linear-gradient(#34e89e, #54a98b, #0f3443);
+    
+    }
+
+    .acheivement_card{
+        width:80%;
+        height: 27%;
+        /* margin: 1rem; */
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        /* background-color: black; */
+    
+        
+        
+    }
+
+    .acheivement_card_XL{
+    
+        height: 27%;
+        width:80%;
+        transform: scale(1.1);
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        /* background: red; */
+    
+    }
+
+
+    .acheivement_card_descr{
+        width: 65%;
+        height: 5rem;
+        /* align-items: center; */
+        /* background-color: #34e89e; */
+ 
+
+    }
+
+
+    .achievement_img{
+        display: flex;
+        justify-content: center;
+        width: 35%;
+        height: 100%;
+        /* background-color: bisque; */
+        overflow: hidden;
+
+    }
+    .achievement_img img{
+        object-fit: contain;
+        width: 100%;
+        
+    }
+}
+
+
+

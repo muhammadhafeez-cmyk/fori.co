@@ -1,33 +1,65 @@
-import React from "react";
-import Footer from "../footer/footer";
-import Banner7 from '../home/banner7/banner7';
-import { PartnersTeam } from "../home/banner6/banner6";
-// import "../partnerpage/partner.css"
+import React, { useState } from 'react'
+import './Products.css'
+import {BiRightArrowAlt, BiLeftArrowAlt} from 'react-icons/bi'
+import { data } from '../../data/AppData'
 
- function Products(){
-    return(
-    <>
-    <div className="partner">
-        <div className="partner_box1">
-    <img className="partner_box1_img" src={require("./Teamgoals-bro.png")} alt="img"/>
-    </div>
-        <center>
-            <div className="partner_team_header">
-                <h1 className="b6_heading ">Our Team</h1>
-                <img className="partner_team_header_img" src={require("./forilogo.png")} alt="img"/>
-                </div>
-                <p className="b6_para partner_team_box-p">Our inspiring and creative team draws on board experience and
-                 networks to create the most powerful outcomes for our clients.</p>
-                </center>
-        <div className="b6_info partner_team_box">
-                <PartnersTeam />
+//  Functions to change product
+
+
+const Products= () => {
+
+  const [id, setId] = useState(1)
+
+  const nextSlide = ()=>{
+    if(id<data.length){
+      setId((prev)=>{
+        return prev+1
+      })
+    }
+
+    console.log(id)
+
+
+  } 
+  const previousSlide = ()=>{
+    if(id>1){
+      setId((prev)=>{
+        return prev-1
+      })
+    }
+    console.log(id)
+  } 
+
+  const project = data.find((item)=>{
+    return item.id ===id
+  })
+  
+  return (
+    <section id='products' className='Products_section section_relative_div'>
+    <div className="Products_Banner project_section_controller">
+      <div className='Products_Banners'>
+        <a href='https://google.com' target='_blank' rel="noreferrer" >
+        <div className='product_image'>
+          <img key={project.id} className='animation' src={project.img} alt="" />
         </div>
-        <Banner7 />
-      
-     
+        </a>
+        <div className='product_description_Container'>
+          <div className="product_description_card">
+            <h4 className='animation_heading' key={project.id}>{project.name}</h4>
+            <p>{project.description}</p>
+          <div className='button_parent'>
+            <button className='View-Demo'>View Demo</button>
+            <div className="project_buttons_container" key={project.id}>
+              <button className={id===1?'deactive': 'project_button'}  onClick={previousSlide}><BiLeftArrowAlt className='btn_icon'/></button>
+              <button className={id===data.length?'deactive': 'project_button'}  onClick={nextSlide}><BiRightArrowAlt className='btn_icon'/></button>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <Footer />
-    </> 
-    )
-  }
-  export default Products;
+</section>
+  )
+}
+
+export default Products

@@ -1,0 +1,118 @@
+.Moto_section{
+    width: 100%;
+    background-color: rgb(254, 254, 254);
+    background: linear-gradient(220deg,
+       #2553d1  10%, #071f5f  20%, #020716 10%);
+}
+
+.Moto_section_controller{
+
+
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    right: 10%;
+
+}
+
+
+.Moto_Banner{
+    
+    width: 80%;
+    height: 90%;
+
+}
+
+.Moto_Banner_flex{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* align-items: center; */
+}
+.Moto_container{
+    width: 50%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    color:var(--color-text-white);
+
+}
+.Moto_container h4{
+    margin-bottom: 2rem;
+    width: 100%;
+    text-align: left;
+    
+
+}
+.Moto_container p{
+    width: 100%;
+    text-align: left;
+    
+
+}
+
+
+.Moto_img {
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    height: 70%;
+    width: 50%;
+    box-sizing: border-box;
+    border: none;
+    padding: 2rem 2rem;
+
+}
+.ceo_img{
+    object-fit: contain;
+}
+
+
+
+
+
+
+.Moto_button:hover {
+    box-shadow: 0 1px 10px var(--color-btn);
+    color: var(--color-text-black);
+}
+
+@media only screen and (max-width: 600px){
+
+    .Moto_section_controller{
+
+
+        position: absolute;
+        top: 8%;
+        left: 10%;
+        right: 10%;
+    
+    }
+    .Moto_Banner_flex{
+        flex-direction: column;
+    }
+    .Moto_container{
+        justify-content: flex-start;
+    width: 100%;
+    height: 70%;
+    margin-top: 0;
+}
+
+.Moto_img {
+    display: flex;
+    justify-content: center;
+
+    height: 50%;
+    width: 100%;
+    padding: 1rem 1rem;
+
+    
+}
+
+
+
+}
