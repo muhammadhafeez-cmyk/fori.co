@@ -1,0 +1,17 @@
+.ImageComp{
+    height: 70vh;
+    width: 100vw;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media only screen and (max-width: 900px){
+    .ImageComp{
+    height: 50vh;
+}
+}

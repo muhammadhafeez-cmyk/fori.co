@@ -1,0 +1,98 @@
+.Partner_section{
+  width: 100vw;
+    background-image: linear-gradient(151deg,#9c598e 20%, rgb(9, 24, 224) 63%);
+    background-attachment: fixed;
+    padding: 4rem 0;
+
+}
+.Partners_flex{
+  width: calc(100vw-8rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin:0 4rem;
+  color: var(--white);
+}
+.products_heading{
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.Partners_flex>div>:nth-child(1){
+
+  font-weight: 400;
+  letter-spacing: -.05rem;
+  line-height: 1;
+
+}
+.Partners_flex>div>:nth-child(2){
+  font-size: 1.1rem;
+  line-height:2.5rem;
+  font-weight: normal;
+
+
+}
+
+.Partners-Cards-Parent{
+    display:flex;
+    width: 60%;
+    flex-wrap:wrap;
+    gap:2rem;
+    margin-top: 3rem;
+}
+.Partner-card{
+    width:7.5rem;
+    border-radius:0.2rem;
+    padding:0.5rem 1rem;
+    background-color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Partner-card>img{
+    width:60%;
+}
+
+
+
+
+@media only screen and (max-width: 900px){
+  .Partners_flex{
+    margin:0 2rem;
+  }
+
+.Partners-Cards-Parent{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+    justify-content: center;
+}
+
+.Partners-Cards-Parent{
+  width: 100%;
+}
+
+}
+
+@media only screen and (max-width: 600px){
+  .Partners-Cards-Parent{
+  gap: 1.5rem;
+  }
+  .Partner-card{
+    width:7rem;
+  }
+
+.Partner-card{
+    padding:0.2rem .5rem;
+
+
+}
+}
+
+@media only screen and (max-width: 320px){
+.Partner-card{
+    width:5rem;
+    padding:0rem .5rem;
+}
+}

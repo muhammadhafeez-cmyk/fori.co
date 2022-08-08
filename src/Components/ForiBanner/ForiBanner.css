@@ -1,0 +1,70 @@
+.ForiBanner { height:100vh;}
+
+  .swiper-pagination-bullet {
+   background-color:#fff;
+}
+
+  .slide1{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/office.jpg');
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    position: relative;
+
+    
+  }
+  .slide2{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/sharing.jpg');
+    background-size:cover;
+    height: 100%;
+    width: 100%;
+    position: relative;
+
+    
+
+  }
+  .slide3{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/heart.jpg');
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    position: relative;
+
+  }
+
+  .banner_slide{
+    font-size: 5rem;
+    font-weight: normal ;
+    color: var(--white);
+    text-align: left;
+    position: absolute;
+    top: 8rem;
+    left: 4rem;
+    width: 60%;
+  }
+
+  @media only screen and (max-width: 900px){
+    .ForiBanner{
+      height: 50vh;
+    }
+    .banner_slide{
+      font-size: 2.5rem;
+    }
+  }
+
+  @media only screen and (max-width: 600px){
+    .ForiBanner{
+      height: 50vh;
+    }
+    .banner_slide{
+      font-size: 2rem;
+    }
+  }
+
+  @media only screen and (max-width: 340px){
+    .banner_slide{
+      top: 4rem;
+      left: 2rem;
+      width: 70%;
+    }
+  }

@@ -1,0 +1,104 @@
+  .Services-main-div {
+    margin: 0 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+    width: calc(100vw-8rem);
+    padding: 4rem 0;
+    border-bottom: 0.6px solid rgba(0,0,0,0.2) ;
+
+
+}
+
+
+.Services-Cards-parent{
+display:flex;
+justify-content: center;
+padding:1rem 2rem;
+}
+
+.Services-card{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border-radius: .6rem;
+    padding:2rem 1rem;
+
+}
+.Services-card:hover{
+box-shadow: none;
+ backdrop-filter: blur(8px);
+ box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+ backdrop-filter: blur(8px);
+}
+.headerServices{
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+
+.Services_card-img{
+
+   width:45%;
+}
+.Services-Card-descrp{
+    display:flex;
+    flex-direction: column;
+    gap:1rem;
+}
+.Services-Card-descrp>h4{
+  font-size: 1rem;
+  line-height:2rem;
+
+
+}
+.Services-Card-descrp>p{
+    
+    font-size: 1.1rem;
+    line-height:2rem;
+    /* text-align: justify; */
+}
+
+
+@media only screen and (max-width: 900px){
+
+
+  .Services-main-div {
+    margin: 0 2rem;
+    justify-content: flex-start;
+    overflow: hidden;
+}
+
+      .Services-Cards-parent{
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 1rem;
+        overflow-x: scroll;
+        padding:2rem 0rem;
+        }
+
+
+         .Services-card{
+          flex: 0 0 17rem;
+          display: flex;
+          border-radius: .6rem;
+          padding:2rem 1rem;
+      
+      }
+
+    }
+
+    @media only screen and (max-width: 350px){
+
+
+    
+          .Services-Cards-parent{
+            display:flex;
+            align-items: flex-start;
+            /* flex-wrap: wrap; */
+            gap: 0rem;
+            overflow-x: scroll;
+            padding:4rem 0rem;
+            }
+        }
