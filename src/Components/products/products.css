@@ -118,12 +118,11 @@ font-size: 1.7rem;
   align-items: center;
   color: var(--gray);
   background-color: transparent;
-  border: none;
   font-size: 1.3rem;
   width: 2.3rem;
   height: 2.3rem;
   border-radius: 50%;
-  border: 1px solid gray;
+  border: 2px solid gray;
 }
 
 /* .............................media Query............. */
