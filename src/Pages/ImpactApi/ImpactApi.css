@@ -64,6 +64,7 @@ color: var(--gray);
 
 }
 .dots{
+    z-index: 2;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -221,7 +222,7 @@ color: var(--gray);
     background-color: #30333f;
 
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: space-around;
     gap:2rem;
     width: 40rem;
     height: 46rem;
@@ -428,7 +429,7 @@ color: var(--gray);
 
 }
 
-@media only screen and (max-width: 460px) {
+@media only screen and (max-width: 600px) {
     .TextBox h1{
         font-size: 2rem;
     }
@@ -441,7 +442,7 @@ color: var(--gray);
         align-items: center;
     }
     .graphs__container__cards{
-        width: 75%;
+        width: 90%;
     }
     .graphs__container__cards{
         height: auto;

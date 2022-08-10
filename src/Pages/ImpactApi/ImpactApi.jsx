@@ -210,41 +210,39 @@ AOS.init({
                     </div>
                     </div>
                     </div>
-                      <p className='graph_para'>Delectus atque odit officiis Delectus atque odit officiis placeat ipsam nihil vero, necessitatibus dolorem debitis. Sapiente esse dolorum quae et atque veritatis magnam? Commodi, deserunt excepturi.</p>
+                      <p className='graph_para'>By this specific ride you have helped the plannet by relaxing {tressData} trees. you have saved {Number (perDaysaving*1000).toFixed(2)} grams of Carbondioxide saved along with {Number(fuelSaved).toFixed(2)} liter of fuel.</p>
                 </div>
                 <Tendots/>
 
             {/* ....................................2nd graph (piechart).................................. */}
-                <div className='graphs__container__cards' data-aos="zoom-in">
+                <div className='graphs__container__cards'>
                 <div className='paperCard'>
                     <Linegraph data={dataY}/>
                     </div>
-                      <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
+                      <p className='graph_para'>If you share {userinput.kms} kms each day, this is the trend analysis of the saved Carbon Dioxide in 5 years </p>
                 </div>
 
                 <Tendots/>
 
 
             {/* ......................................3rd graph................................... */}
-                <div className='graphs__container__cards' data-aos="zoom-in">
+                <div className='graphs__container__cards'>
                 <div className='paperCard'>
 
                       <BarChart data={tressData}/>
                       </div>
-                      <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
+                      <p className='graph_para'>By each shared ride you are contributing to a greener planet by removing the stress from the trees.</p>
                 </div>
                 <Tendots/>
 
 
-
-
             {/* ..........................................4rd graph................................... */}
-                <div className='graphs__container__cards' data-aos="zoom-in">
+                <div className='graphs__container__cards'>
                 <div className='paperCard'>
 
                     <PieChart data={piedata} legend={true} styless={{width:"100%",height: size }} innerRadius={"45%"} outerRadius={"65%"} cornerRadius={3}/>
                     </div>
-                      <p className='graph_para'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quae pariatur incidunt magnam nulla blanditiis dolorem quis nemo laudantium itaque aliquid atque, provident quidem labore doloremque enim recusandae, libero eveniet!</p>
+                      <p className='graph_para'>Each shared ride reduces a specific number of vehicles from each catagory which depends upon the location of shared ride.</p>
                 </div>
             {/*...........................................4rd graph end here.............................  */}
           </div>
@@ -283,7 +281,7 @@ export default ImpactApi;
 const Tendots =()=>{
 
   return(
-    <div id='calculation' className='dots'  data-aos="zoom-in">
+    <div id='calculation' className='dots'>
     <div></div>
     </div>
 

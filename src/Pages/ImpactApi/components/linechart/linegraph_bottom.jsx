@@ -22,11 +22,11 @@ export default class Example extends PureComponent {
           type='number'
           tick={{ fontSize: '10px' }}
           stroke='white'
-          // tickCount={15}
+          tickCount={3}
           // domain={[0, dataMax => Math.ceil(Number(dataMax) / 10000) * 10000]}
           // tickFormatter={tick => `${Math.floor(tick).toLocaleString('pt-BR')}`}
-          tickMargin={0}
-          unit='  kg'
+          tickMargin={10}
+          unit=' kg'
               // label={{ value: 'carbondioxide in kg', angle: -90, position: 'insideLeft' ,textAnchor: 'middle' ,stroke:"transparent" ,strokeWidth:1}}
                /> 
           <Tooltip />
