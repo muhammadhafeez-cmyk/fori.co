@@ -114,6 +114,7 @@
   .btn_API:hover{
     background-color: rgba(0,0,0,0.4);
     color: var(--white);
+    cursor: pointer;
     }
   @media screen and (max-width:900px) {
       .text_controller{

@@ -87,6 +87,7 @@
 .View-Demo:hover{
 background-color: rgba(0,0,0,0.4);
 color: var(--white);
+cursor: pointer;
 }
 
 .project_button{
