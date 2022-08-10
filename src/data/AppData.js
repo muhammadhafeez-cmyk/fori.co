@@ -33,21 +33,16 @@ export const data=[
 export const ServicesData=[
   {id:1,
   h:"Backend Development",
-  p:"Fori creates systems where web applications' 'behind-the-scenes' functionality is handled by backend development",
+  p:"Fori creates systems and web applications where 'behind-the-scenes' functionality is always time and cost effcient",
   img:"backendDevelopment.jpg"
   },
 
   {id:2,
   h:"Mobility Solutions",
-  p:"Business mobility solutions will help your business to rapidly enhance management through mobile devices withology.",
+  p:"Business mobility solutions will help you rapidly grow your business on a lesser cost of environmental damages",
   img:"mobilitysolution.jpg"
 
   },
-//     {h:"Cloud Services",
-//     p:"The transfer of user data from front-end clients (e.g., users' servers, tablets, desktops, laptops—anything onnly",
-//     img:"backendDevelopment.webp"
-
-// },
   {id:3,
   h:"Bluetooth Integrations",
   p:"Fori enables Bluetooth integration, including network stacks, which allows a device to exchange data wirelessly",
@@ -56,7 +51,7 @@ export const ServicesData=[
 },
   {id:4,
   h:"Impact Dashboards",
-  p:"Fori is a leading in the path of sustainable management technologies. We provide a one stop solution for all ndards.",
+  p:"Fori is leading in the path of business analytics to provide one stop shop solutions for informed decisions",
   img:"Co2.jpg"
 
 },
