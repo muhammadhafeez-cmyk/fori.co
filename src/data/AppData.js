@@ -1,17 +1,17 @@
 export const data=[
   {
-      id:1,
+    id:1,
+    name: 'Impact APi',
+    description: "Fori has developed an API to calculate your daily ride Impact Effciently",
+    img: require('../assets/02.png'),
+    link:"/impact-Calculation"
+},
+  {
+      id:2,
       name: 'Behavioural Dashboards',
       description: "We provide dashboards to analyse the usage & behavioural analytics",
       img: require('../assets/01.png'),
       link:"https://dashboardv1.fori.co/"
-  },
-  {
-      id:2,
-      name: 'Impact APi',
-      description: "Fori has developed an API to calculate your daily ride Impact Effciently",
-      img: require('../assets/02.png'),
-      link:"/impact-Calculation"
   },
   {
       id:3,
