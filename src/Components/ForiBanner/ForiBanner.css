@@ -5,7 +5,7 @@
 }
 
   .slide1{
-    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/office.jpg');
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/world.jpg');
     background-size: cover;
     height: 100%;
     width: 100%;
@@ -34,7 +34,8 @@
 
   .banner_slide{
     font-size: 5rem;
-    font-weight: normal ;
+    font-weight: 700;
+    /* font-weight: normal ; */
     color: var(--white);
     text-align: left;
     position: absolute;

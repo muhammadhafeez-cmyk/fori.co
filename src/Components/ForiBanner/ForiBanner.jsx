@@ -40,7 +40,7 @@ const ForiBanner = () => {
         </SwiperSlide>
         <SwiperSlide>
             <div className="slide3">
-                <h1 className="banner_slide">Striving For a Safer and Better World</h1>
+                <h1 className="banner_slide">Striving for Safer and a Better World</h1>
             </div>
         </SwiperSlide>
 

@@ -65,42 +65,42 @@ export const ServicesData=[
 export const partners=[
   {
       id: 1,
-      logo: "azure.png",
+      logo: "azure.png"
     },
     {
       id: 2,
-      logo: "hayk.png",
+      logo: "hayk.png"
     },
     {
       id: 3,
-      logo: "sapNs2.png",
+      logo: "sapNs2.png"
     },
     {
       id: 4,
-      logo: "p.png",
+      logo: "p.png"
     },
     {
       id: 5,
-      logo: "telenor.png",
+      logo: "telenor.png"
     },
     {
       id: 6,
-      logo: "forimazoodri.png",
+      logo: "forimazoodri.png"
     },
     {
       id: 7,
-      logo: "undp.png",
+      logo: "undp.png"
     },
     {
       id: 8,
-      logo: "velocity.png",
+      logo: "velocity.png"
     },
     {
       id: 9,
-      logo: "aws.png",
+      logo: "aws.png"
     },
     {
       id: 10,
-      logo: "jazz.png",
+      logo: "jazz.png"
     },
   ];

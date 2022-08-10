@@ -41,7 +41,7 @@ const Api= () => {
         //   clickable: true,
         // }}
         pagination={{
-          type: "progressbar",
+          type: "progressbar"
         }}
         navigation={true}
         modules={[Parallax, Pagination, Navigation]}

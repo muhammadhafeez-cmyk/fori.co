@@ -21,12 +21,11 @@ function Home() {
           <Mission/>
           <ImageComp sectionName = 'one'/>
           <API/>
-          <ImageComp sectionName = 'two'/>
           <Products/>
+          <ImageComp sectionName = 'two'/>
           <Services/>
           <Partners/>
           <OurPartners/>
-          {/* <Contact/> */}
           <ContactUs/>
     </div>
   );

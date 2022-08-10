@@ -22,7 +22,7 @@ var perYearsaving;
 function ImpactApi() {
 AOS.init({
   offset: 300, 
-  delay: 100,
+  delay: 100
 }
 );
 
