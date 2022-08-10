@@ -34,13 +34,13 @@ export const ServicesData=[
   {id:1,
   h:"Backend Development",
   p:"Fori creates systems where web applications' 'behind-the-scenes' functionality is handled by backend development",
-  img:"backendDevelopment.webp"
+  img:"backendDevelopment.jpg"
   },
 
   {id:2,
   h:"Mobility Solutions",
   p:"Business mobility solutions will help your business to rapidly enhance management through mobile devices withology.",
-  img:"mobilitysolution.png"
+  img:"mobilitysolution.jpg"
 
   },
 //     {h:"Cloud Services",
@@ -51,13 +51,13 @@ export const ServicesData=[
   {id:3,
   h:"Bluetooth Integrations",
   p:"Fori enables Bluetooth integration, including network stacks, which allows a device to exchange data wirelessly",
-  img:"bluetooth.webp"
+  img:"bluetooth.jpg"
 
 },
   {id:4,
   h:"Impact Dashboards",
   p:"Fori is a leading in the path of sustainable management technologies. We provide a one stop solution for all ndards.",
-  img:"Co2.webp"
+  img:"Co2.jpg"
 
 },
 ]
