@@ -172,12 +172,29 @@ font-size: 1.7rem;
 
   }
 
-
+  @media only screen and (max-width: 900px){
+    .product_description_Container{
+      height: 10rem;
+    }
+  }
+  @media only screen and (max-width: 700px){
+    .product_description_Container{
+      height: 12rem;
+    }
+  }
+  @media only screen and (max-width: 420px){
+    .product_description_Container{
+      height: 14rem;
+    }
+  }
 
 @media only screen and (max-width: 300px){
 
 .project_buttons_container{
   gap:0.5rem;
+}
+.product_description_Container{
+  height: 16rem;
 }
 }
 
