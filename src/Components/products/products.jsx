@@ -2,6 +2,10 @@ import React, { useState } from 'react';
 import './products.css'
 import {BiRightArrowAlt, BiLeftArrowAlt} from 'react-icons/bi'
 import { data } from '../../data/AppData'
+import img2  from '../../assets/01.png'
+import img1  from '../../assets/02.png'
+import img3  from '../../assets/03.png'
+import img4  from '../../assets/04.png'
 
 //  Functions to change product
 
@@ -17,13 +21,13 @@ const Products= () => {
       })
     }
 
-    console.log(id)
-
 
   }
   const previousSlide = ()=>{
     if(id>1){
+
       setId((prev)=>{
+
         return prev-1
       })
     }
@@ -35,10 +39,10 @@ const Products= () => {
 
   return (
     <section id='products' className='Products_section'>
-      <div className='Products_Banners'  key={project.id}>
+      <div className='Products_Banners'>
         <a href={project.link} target='_blank' rel="noreferrer" >
         <div className='product_image'>
-          <img src={project.img} alt="" />
+          <img src={id===1?img1:id===2?img2:id===3?img3:id===4?img4:null} alt="" />
         </div>
         </a>
         <div className='product_description_Container' >
@@ -49,7 +53,7 @@ const Products= () => {
           <a href={project.link} target='_blank' rel="noreferrer" >
             <button className='View-Demo'>View Demo</button>
           </a>
-            <div className="project_buttons_container" key={project.id}>
+            <div className="project_buttons_container">
               <button className={id===1?'deactive': 'project_button'}  onClick={previousSlide}><BiLeftArrowAlt className='btn_icon'/></button>
               <button className={id===data.length?'deactive': 'project_button'}  onClick={nextSlide}><BiRightArrowAlt className='btn_icon'/></button>
             </div>
