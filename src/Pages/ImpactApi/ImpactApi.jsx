@@ -11,20 +11,12 @@ import ScrollProgress from '../../Components/ScrollProgress/ScrollProgress'
 import {RiLinkedinLine} from 'react-icons/ri'
 import {RiTwitterLine} from 'react-icons/ri'
 import {IoLogoInstagram} from 'react-icons/io'
-// import bgvideo from '../../assets/calc_bg.mp4'
-import AOS from 'aos';
-import 'aos/dist/aos.css'; // You can also use <link> for styles
 import './ImpactApi.css'
 
 
 var perYearsaving;
 
 function ImpactApi() {
-AOS.init({
-  offset: 300, 
-  delay: 100
-}
-);
 
     const [renderGraph,setrenderGraph]=useState(false);
     const [notify,setNotify]=useState({selectCountry:false,kmsValue:false});
@@ -154,7 +146,7 @@ AOS.init({
     return (
         <div style={{position:'relative' , background:'#282b35'}}>
     <div id='calculation_itro' className='Api_section_calc' >
-        <div className="TextBox card_layout" data-aos="zoom-in">
+        <div className="TextBox card_layout">
                 <h1>Calculate Impact of Electric Cars</h1>
 
                 <p>The Fori team of sustainability specialists carried out a comprehensive study to come up with an easy and accessible concept to measure the impacts of EV sharing. Our tech is accessible to anyone who wants to contribute towards the reduction of there carbon footprint. Our tech is based on a comprehensive set of indicators. These measurements of EV impacts decision making both a personal and policy levels. </p>
@@ -166,7 +158,7 @@ AOS.init({
 
 
            {/* .............................................................form for user input....................................... */}
-        <form className='form card_layout' onSubmit={submit} data-aos="zoom-in">
+        <form className='form card_layout' onSubmit={submit}>
 
             <div className="Selection_div">
             <div className="countryselector">
@@ -194,7 +186,7 @@ AOS.init({
             <Tendots/>
 
             {/* ....................................first graph........................... */}
-                <div className='graphs__container__cards' id="graphs" data-aos="zoom-in">
+                <div className='graphs__container__cards' id="graphs">
                     <div className='paperCard'>
                     <div className='graphs__container__firstcard'>
                     <div className='graphs__container__fcard_header'>

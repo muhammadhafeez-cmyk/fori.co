@@ -1,10 +1,17 @@
 import React from 'react'
+import './Map.css'
 
 const Map = () => {
   return (
-    <div>
-        <div style={{width: "100%", boxSizing:'border-box'}}><iframe width="100%" height="400" frameBorder="0" scrolling="no" marginHeight="0" marginWidth="0" title='Fori.inc Location' src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=en&amp;q=543%20Center%20Dr,%20Palo+(Fori.co)&amp;t=p&amp;z=13&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"><a href="https://www.maps.ie/distance-area-calculator.html">measure area map</a></iframe></div>
+    <div className='map'>
+    <h2 className='heading'>Office Locations</h2>
+      <div className='map_child'><div className='mark'></div><p className="para">Oslo</p></div>
+      <div className='map_child'><div className='mark'></div><p className="para">Dubai</p></div>
+      <div className='map_child'><div className='mark'></div><p className="para">Washington, D.C</p></div>
+      <div className='map_child'><div className='mark'></div><p className="para">Silicon Valey</p></div>
+      <div className='map_child'><div className='mark'></div><p className="para">Islamabad</p></div>
     </div>
+
   )
 }
 

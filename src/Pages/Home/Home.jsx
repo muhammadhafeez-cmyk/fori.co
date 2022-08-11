@@ -11,6 +11,7 @@ import Partners from '../../Components/Partners/Partners'
 // import Contact from '../../Components/Contact/Contact'
 import MobileNav from '../../Components/MobileNav/MobileNav'
 import ContactUs from '../../Components/Contact_Us/ContactUs';
+import ForiShare from '../../Components/ForiShare/ForiShare';
 
 function Home() {
   return (
@@ -23,6 +24,7 @@ function Home() {
           <API/>
           <Products/>
           <ImageComp sectionName = 'two'/>
+          <ForiShare/>
           <Services/>
           <Partners/>
           <OurPartners/>
