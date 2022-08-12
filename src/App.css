@@ -108,3 +108,7 @@ a{
   font-size: 1rem;
   color: var(--black);
 }
+
+.bold_heading{
+  font-weight: 600;
+}

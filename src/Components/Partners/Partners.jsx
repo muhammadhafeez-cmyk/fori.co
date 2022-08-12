@@ -8,7 +8,7 @@ const About= () => {
     <section id='about' className='partner_section'>
 
     <div className="partner_Banner">
-      <h2 className='heading'>Meet our Team of Experts</h2>
+      <h2 className='heading bold_heading'>Meet our Team of Experts</h2>
       <div className='partner_cards_div'>
 
         <div className='partner_card'>

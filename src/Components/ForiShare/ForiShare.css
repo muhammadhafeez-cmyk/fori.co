@@ -5,6 +5,9 @@
     padding: 4rem 4rem;
     justify-content: space-evenly;
     background-image: linear-gradient(to right, #561010 0%, black 100%);
+    background: url('../../assets/sharebg.jpg');
+    background-attachment: fixed;
+    
 
 }
 .ForiShare_left{
@@ -14,7 +17,6 @@
     gap: 1.5rem;
     color: var(--white);
 }
-
 .ForiShare_right{
     display: flex;
     justify-content: center;
@@ -22,7 +24,6 @@
     height: 50%;
     width: 30%;
     border: 5px solid white;
-    border-radius: 50%;
 
 }
 
@@ -64,7 +65,6 @@
 
     .ForiShare_right{
         width: 70%;
-        border-radius: 0%;
     
     }
     

@@ -12,6 +12,6 @@
     .ImageComp{
     height: 50vh;
     background-attachment: scroll;
-
+    display: none;
 }
 }

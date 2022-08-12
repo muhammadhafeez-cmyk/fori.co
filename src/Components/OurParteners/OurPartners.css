@@ -18,20 +18,7 @@
   flex-direction: column;
   gap: 1.5rem;
 }
-.Partners_flex>div>:nth-child(1){
 
-  font-weight: 400;
-  letter-spacing: -.05rem;
-  line-height: 1;
-
-}
-.Partners_flex>div>:nth-child(2){
-  font-size: 1.1rem;
-  line-height:2.5rem;
-  font-weight: normal;
-
-
-}
 
 .Partners-Cards-Parent{
     display:flex;
