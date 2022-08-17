@@ -3,7 +3,7 @@ import './ScrollProgress.css'
 import { useState, useEffect } from 'react'
 import {BsArrowUp} from 'react-icons/bs'
 
-const ScrollProgress = () => {
+const ScrollProgress = ({bgColor, gradientColor}) => {
     const [completion, setCompletion] = useState(0)
 
     useEffect(()=>{
@@ -27,8 +27,8 @@ const ScrollProgress = () => {
 
 
   return (
-    <div className={completion ? 'onView progress' : 'onHide'} style={{background: `conic-gradient( #c177f5 ${completion}%, transparent ${completion}%)`}}>
-    <span className={completion ? 'onView ProgressValue' : 'onHide'} onClick={()=>{document.documentElement.scrollTop=0}}><BsArrowUp className='arrow'/></span>
+    <div className={completion>5 ? 'progress' : 'onHidePRogress'} style={{background: `conic-gradient( ${gradientColor} ${completion}%, transparent ${completion}%)`}}>
+    <span className={completion>5 ? 'ProgressValue' : 'onHideValue'} style={{backgroundColor:bgColor}} onClick={()=>{document.documentElement.scrollTop=0}}><BsArrowUp style={{color:gradientColor}}/></span>
 
     
     </div>

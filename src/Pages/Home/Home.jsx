@@ -11,7 +11,7 @@ import MobileNav from '../../Components/MobileNav/MobileNav'
 import ContactUs from '../../Components/Contact_Us/ContactUs';
 import ForiShare from '../../Components/ForiShare/ForiShare';
 import ProductsSection from '../../Components/ProductsSection/ProductsSection';
-
+import ScrollProgress from '../../Components/ScrollProgress/ScrollProgress'
 function Home() {
   return (
     <div className="Home">
@@ -27,6 +27,8 @@ function Home() {
           <Partners/>
           <OurPartners/>
           <ContactUs/>
+          <ScrollProgress bgColor="rgba(255,255,255,0.9)" gradientColor="#9c9c9c"/>
+          
     </div>
   );
 }

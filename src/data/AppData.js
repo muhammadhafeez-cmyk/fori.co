@@ -3,28 +3,28 @@ export const data=[
     id:1,
     name: 'Impact APi',
     description: "Fori has developed an API to calculate your daily ride Impact Effciently",
-    img: require('../assets/02.png'),
+    img: require('../assets/01.webp'),
     link:"/impact-Calculation"
 },
   {
       id:2,
       name: 'Behavioural Dashboards',
       description: "We provide dashboards to analyse the usage & behavioural analytics",
-      img: require('../assets/01.png'),
+      img: require('../assets/02.webp'),
       link:"https://dashboardv1.fori.co/"
   },
   {
       id:3,
       name: 'Analytical Dashboards',
       description: "We are helping our clients to explore their data for better business decisions",
-      img: require('../assets/03.png'),
+      img: require('../assets/03.webp'),
       link:"https://dashboardv2.fori.co/"
   },
   {
       id:4,
       name: 'Impact Dashboards',
       description: "We provides efficient solutions to measure environmental impact",
-      img: require('../assets/04.png'),
+      img: require('../assets/04.webp'),
       link:"https://app.powerbi.com/view?r=eyJrIjoiMTZkMzM1NmYtMGIyYS00MTBhLTkxYWYtMTExNjg2ZTFkYzQ3IiwidCI6IjVkNmNhMzU1LTJjNzQtNGI3Yy1hOTI2LTBlMGUxYjg0MjUxNiIsImMiOjl9"
   }
 
@@ -99,3 +99,4 @@ export const partners=[
       logo: "jazz.png"
     },
   ];
+

@@ -1,38 +1,56 @@
-import React from 'react'
+import React, { useState } from 'react';
 import './ProductsSection.css'
-import {data} from '../../data/AppData'
+import {CgArrowRightO,CgArrowLeftO} from "react-icons/cg";
+import { data } from '../../data/AppData'
 
-const ProductsSection = () => {
+//  Functions to change product
+
+
+const ProductsSection= () => {
+
+  const [id, setId] = useState(1)
+
+  const nextSlide = ()=>{
+    if(id<data.length){
+      setId(id+1)
+    }
+
+  }
+  const previousSlide = ()=>{
+    if(id>1){
+      setId(id-1)
+    }
+  }
+
+  const project = data.find((item)=>{
+    return item.id ===id
+  })
+
   return (
-        
-    <div className='productsWrap'>
-    <div className='products_heading_container'>
-    <h2 className="heading bold_heading">Products & Smart Solutions</h2>
-    <p className="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis nostrum molestiae,</p>
-    </div>
-    <div className='ProductsSection'>
-        {data.map((item)=>{
-            return(
-                <div className='article_parent'>
-                <article className='products_article'> 
-                <div className='Product_image'>
-                <a href={item.link} target='_blank' rel="noreferrer" ><img src={item.img} alt="" /></a>
-                <a className='image_link' href={item.link} target='_blank' rel="noreferrer" >View Demo</a>
-                </div>
-                <div className='products_description'>
-                    <h2 className='heading'>{item.name}</h2>
-                    <p className='para item_description'>{item.description}</p>
-                    <a href={item.link} target='_blank' rel="noreferrer" >
-                    <button className='View-Demo'>View Demo</button>
-                    </a>
-                </div>
-                </article>
-                </div>
-            )
-        })}
+    <section id='products' className='Products_section'>
+            <div className='product_image'>
 
-    </div>
-    </div>
+        {data.map((item)=>{
+          return(
+              <img key={item.id} className={item.id===id?'CurrentSlide':'HideSlide'} src={item.img} alt="" />
+          )
+        })}
+            </div>
+
+        <div className='Products_description'>
+          <h2 className='heading'>{project.name}</h2>
+          <p className='para paraheight'>{project.description}</p>
+          <div className='button_container'>
+          <div className='navigationButton'>
+          <button className={id<=1?'deactive':'active'} onClick={previousSlide}><CgArrowLeftO className='Arrow_icon'/></button>
+          <a href={project.link} className='viewDemo' target='_blank'  rel="noreferrer">ViewDemo</a>
+          <button className={id>=data.length?'deactive':'active'} onClick={nextSlide}><CgArrowRightO className='Arrow_icon'/></button>
+          </div>
+        </div>
+        </div>
+      
+        
+</section>
   )
 }
 

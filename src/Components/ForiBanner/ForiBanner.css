@@ -5,7 +5,7 @@
 }
 
   .slide1{
-    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/world.jpg');
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/world.webp');
     background-size: cover;
     height: 100%;
     width: 100%;
@@ -14,7 +14,7 @@
     
   }
   .slide2{
-    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/sharing.jpg');
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/sharing.webp');
     background-size:cover;
     height: 100%;
     width: 100%;
@@ -24,7 +24,7 @@
 
   }
   .slide3{
-    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/heart.jpg');
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../assets/heart.webp');
     background-size: cover;
     height: 100%;
     width: 100%;

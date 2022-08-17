@@ -5,7 +5,7 @@
     padding: 4rem 4rem;
     justify-content: space-evenly;
     background-image: linear-gradient(to right, #561010 0%, black 100%);
-    background: url('../../assets/sharebg.jpg');
+    background-image: url('../../assets/sharebg.webp');
     background-attachment: fixed;
     
 
@@ -24,8 +24,8 @@
     height: 50%;
     width: 30%;
     border: 5px solid white;
-
 }
+
 
 #car_vedio{
     object-fit: contain;

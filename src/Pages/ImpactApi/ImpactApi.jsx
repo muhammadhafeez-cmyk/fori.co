@@ -259,7 +259,7 @@ function ImpactApi() {
             </div>
             </div>
 
-        <ScrollProgress/>
+        <ScrollProgress bgColor="#30333f" gradientColor="#c177f5"/>
 
     </div>
     </div>
