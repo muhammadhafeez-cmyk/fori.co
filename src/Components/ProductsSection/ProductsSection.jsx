@@ -27,9 +27,13 @@ const ProductsSection= () => {
   })
 
   return (
-    <section id='products' className='Products_section'>
-            <div className='product_image'>
-
+    <section id='products' className='products_section'>
+        <div className='headerProducts'>
+          <h2 className='heading bold_heading'>Products & Smart Solutions</h2>
+          <p className='para'>Our team has developed products to aid informed decision making and help you grow exponentially</p>
+        </div>
+      <div className='Products_banner'>
+        <div className='product_image'>
         {data.map((item)=>{
           return(
               <img key={item.id} className={item.id===id?'CurrentSlide':'HideSlide'} src={item.img} alt="" />
@@ -48,7 +52,7 @@ const ProductsSection= () => {
           </div>
         </div>
         </div>
-      
+        </div>
         
 </section>
   )

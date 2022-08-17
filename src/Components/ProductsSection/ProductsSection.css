@@ -1,13 +1,25 @@
-.Products_section{
+.products_section{
+    padding: 4rem 0;
+    margin: 0 4rem;
+    display: flex;
+    flex-direction: column;
+    gap:1.5rem;
+}
+
+.Products_banner{
     display: grid;
    grid-template-columns: 1.5fr 1fr;
    justify-content: center;
    align-items: center;
    color: var(--black);
-   padding: 4rem 0;
-   margin: 0 4rem;
+
    gap: 2rem;
    user-select: none;
+}
+.headerProducts{
+    display: flex;
+    flex-direction: column;
+    gap:1.5rem;
 }
 
 .product_image{
@@ -109,20 +121,17 @@
 
 }
 @media only screen and (max-width: 900px){
-    .Products_section{
+    .Products_banner{
         display: grid;
        grid-template-columns: 1fr;
-       justify-content: center;
-       align-items: center;
-       color: var(--black);
-       padding: 4rem 0;
-       margin: 0 2rem;
-       gap: 2rem;
+       gap: 1.5rem;
     }
 
-    .paraheight{
-
+    .products_section{
+        padding: 4rem 0;
+        margin: 0 2rem;
     }
+    
 }
 
 @media only screen and (max-width: 620px){
