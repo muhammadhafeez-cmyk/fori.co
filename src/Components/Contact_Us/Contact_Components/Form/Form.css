@@ -5,15 +5,21 @@
     gap: 1.5rem;
     padding: 2rem;
 }
-.Form_Container input {
+
+.Form_Container form{
+    display: flex;
+    flex-direction: column;
+    gap:0.3rem
+}
+.Form_Container>form>input{
     border: none;
     border-bottom: 0.6px solid rgba(0,0,0,0.2);
     border-radius: 0;
     margin-left: 5px;
     outline: none !important;
-    width: fit-content;
+    width: 100%;
     height: fit-content;
-    padding: 0;
+    padding-left: 0.4rem;
     margin: 0;
     color:gray;
     font-size: 1rem;
@@ -21,8 +27,23 @@
     letter-spacing: .025rem;
     line-height: 2; 
 }
-.Form_Container p{
-    line-height: 3rem;
+
+.Form_Container>form>textarea{
+    border: none;
+    border-bottom: 0.6px solid rgba(0,0,0,0.2);
+    border-radius: 0;
+    margin-left: 5px;
+    outline: none !important;
+    width: 100%;
+    height: fit-content;
+    padding-left: 0.4rem;
+    margin: 0;
+    color:gray;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: .025rem;
+    line-height: 2; 
+    resize: none;
 }
 .contact_btn{
     background-color: transparent;
@@ -31,7 +52,6 @@
     justify-content: center;
     align-items: center;
     gap: 3rem;
-
-
+    margin-top: 0.4rem;
 }
 

@@ -67,9 +67,11 @@ const Form = () => {
 
   return (
     <div className='Form_Container'>
-        <h2 className="heading">Pitch Us</h2>
+        <h2 className="heading">Send Message</h2>
         <form action="" ref={form}>
-        <p>Hello, my name is <input name="name" type="text" value={input.name} onChange={fillDetails} required /> my E-mail address is <input type="email" name='email' value={input.email} onChange={fillDetails} required /> and I would like to discuss about <input name="message" type="text" value={input.message} onChange={fillDetails} required /></p>
+        <input name="name" type="text" placeholder='Enter your name' value={input.name} onChange={fillDetails} required />
+        <input type="email" name='email' placeholder='Enter your email' value={input.email} onChange={fillDetails} required />
+        <textarea name="message" type="text"  placeholder='Type your message' rows="3" value={input.message} onChange={fillDetails} required />
         <div>
         <button type='submit' className='btn btn_primary contact_btn'  onClick={sendEmail}><BiSend style={{ fontSize: '1.5rem'}}/></button>
         </div>

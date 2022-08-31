@@ -30,7 +30,7 @@ const ProductsSection= () => {
     <section id='products' className='products_section'>
         <div className='headerProducts'>
           <h2 className='heading bold_heading'>Products & Smart Solutions</h2>
-          <p className='para'>Our team has developed products to aid informed decision making and help you grow exponentially</p>
+          <p className='para'>Our team has developed products to aid informed decision making which helps you to grow exponentially</p>
         </div>
       <div className='Products_banner'>
         <div className='product_image'>
