@@ -10,7 +10,6 @@ import {toast} from "react-toastify";
 
 const Form = () => {
 
-  const[sent, setSent] = useState('')
   const form = useRef()
   const [input, setInput] = useState({
     name:'',
@@ -28,39 +27,27 @@ const Form = () => {
 
 
 
-  const sendEmail = (e) => {
-    e.preventDefault();
-    if(input.name && input.email && input.message){
-        setInput({
-            name:'',
-            email:'',
-            message:''
+      const sendEmail = (e) => {
+        e.preventDefault();
+        if(input.name!=='' && input.email!=='' && input.message!==''){
+        emailjs.sendForm('service_oq9ubr8', 'template_8pxgwx8', form.current, 'NKZ6rJ2TPd2TYecM3') //fori
+          .then((result)=>{
+            toast.info(result.status===200 &&'Message Sent')
+            setInput({
+                name:'',
+                email:'',
+                message:''
+              })
           })
-    emailjs.sendForm('service_oq9ubr8', 'template_8pxgwx8', form.current, 'NKZ6rJ2TPd2TYecM3')
-      .then((result) => {
-          setSent(true)
-          toast('Message Sent')
-      }, (error) => {
-          setSent(false)
-          toast.error('Network Issue')
+          .catch((error)=>{
+            toast.info(error.status===0 &&'Network Issue')
+          })}
+          else{
+            toast.error('Please fill the required fields')
+          }
+      };
+    
 
-      })}
-      else{
-        toast.error('Please fill the required fields')
-      }
-  };
-
-
-
-  useEffect(()=>{
-    if (!sent===''){
-      setTimeout(()=>{
-        setSent((prev)=>{
-          return ''
-        })
-      },8000)
-    }
-  })
 
 
 
