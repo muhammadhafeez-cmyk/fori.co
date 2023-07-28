@@ -70,7 +70,7 @@ const Api= () => {
         <SwiperSlide>
         <div className="text_controller">
         <div className="title" >
-            <h4>FORI made calculating Carbon Footprint for industries and indviuals as easy as 2x2</h4>
+            <h4>FORI made calculating Carbon Footprint for industries and individuals as easy as 2x2</h4>
           </div>
           <div className="text">
             <p>
@@ -88,7 +88,7 @@ const Api= () => {
           </div>
           <div className="text">
         <p className="slider_span lets_talk">Let's Talk <a href="#contact"><MdEmail className="lets_talk_icon"/></a></p>
-        <p>You can also see the our products here</p>
+        <p>You can also see our products here</p>
           <a href="#products"><button className="btn_API">View Products</button></a>
           </div>
           </div>

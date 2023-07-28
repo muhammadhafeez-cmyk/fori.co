@@ -2,7 +2,7 @@ export const data=[
   {
     id:1,
     name: 'Impact APi',
-    description: "Fori has developed an API to calculate your daily ride Impact Effciently",
+    description: "Fori has developed an API to calculate your daily ride impact efficiently.",
     img: require('../assets/01.webp'),
     link:"/impact-Calculation"
 },
@@ -33,7 +33,7 @@ export const data=[
 export const ServicesData=[
   {id:1,
   h:"Backend Development",
-  p:"Fori creates systems and web applications where 'behind-the-scenes' functionality is always time and cost effcient",
+  p:" FORI creates systems and web applications where 'behind-the-scenes' functionality is always time and cost-efficient.",
   img:"backendDevelopment.jpg"
   },
 
