@@ -8,7 +8,7 @@ const Map = () => {
       <div className='map_child'><div className='mark'></div><p className="para">Oslo</p></div>
       <div className='map_child'><div className='mark'></div><p className="para">Dubai</p></div>
       <div className='map_child'><div className='mark'></div><p className="para">Washington, D.C</p></div>
-      <div className='map_child'><div className='mark'></div><p className="para">Silicon Valey</p></div>
+      <div className='map_child'><div className='mark'></div><p className="para">Silicon Valley</p></div>
       <div className='map_child'><div className='mark'></div><p className="para">Islamabad</p></div>
     </div>
 

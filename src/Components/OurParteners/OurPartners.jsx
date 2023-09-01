@@ -9,7 +9,7 @@ const OurPartners= () => {
     <section id='about' className='Partner_section'>
     <div className="Partners_flex">
         <div className='products_heading'>
-        <h2 className='bold_heading heading'>Our Powerfull Partners</h2>
+        <h2 className='bold_heading heading'>Our Powerful Partners</h2>
         <p className='para'>Fori enjoys strong relationships with leading names in the tech world and beyond.</p>
         </div>
     
