@@ -192,7 +192,7 @@ function ImpactApi() {
                     <div className='graphs__container__fcard_header'>
                         <h2 className='fcard_heading'>Congratulation 
                         <span role="img" aria-label="congrats">🎉</span></h2>
-                        <p>You're helping us in saving the planet by promoting ride sharing. </p>
+                        <p>Your are helping us in saving the planet by promoting ride sharing </p>
                         <h5>Your contribution towards the green planet with this ride is</h5>
                     </div>
                     <div className='graphs__container__fcard'>
@@ -202,7 +202,7 @@ function ImpactApi() {
                     </div>
                     </div>
                     </div>
-                      <p className='graph_para'>By taking this specific ride, you have helped the planet by saving {tressData} trees. You have saved  {Number (perDaysaving*1000).toFixed(2)} grams of carbon dioxide, along with {Number(fuelSaved).toFixed(2)} liters of fuel.</p>
+                      <p className='graph_para'>By this specific ride you have helped the plannet by relaxing {tressData} trees. you have saved {Number (perDaysaving*1000).toFixed(2)} grams of Carbondioxide saved along with {Number(fuelSaved).toFixed(2)} liter of fuel.</p>
                 </div>
                 <Tendots/>
 

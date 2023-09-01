@@ -22,13 +22,15 @@
 
 .Partners-Cards-Parent{
     display:flex;
-    width: 60%;
+    width: 100%;
     flex-wrap:wrap;
+    justify-content: start;
     gap:2rem;
     margin-top: 3rem;
+    object-fit: cover;
 }
 .Partner-card{
-    width:7.5rem;
+    width:6.5rem;
     border-radius:0.2rem;
     padding:0.5rem 1rem;
     background-color:white;
@@ -38,7 +40,7 @@
 }
 
 .Partner-card>img{
-    width:60%;
+    width:100%;
 }
 
 

@@ -2,7 +2,7 @@ export const data=[
   {
     id:1,
     name: 'Impact APi',
-    description: "Fori has developed an API to calculate your daily ride impact efficiently.",
+    description: "Fori has developed an API to calculate your daily ride Impact Effciently",
     img: require('../assets/01.webp'),
     link:"/impact-Calculation"
 },
@@ -26,14 +26,22 @@ export const data=[
       description: "We provides efficient solutions to measure environmental impact",
       img: require('../assets/04.webp'),
       link:"https://app.powerbi.com/view?r=eyJrIjoiMTZkMzM1NmYtMGIyYS00MTBhLTkxYWYtMTExNjg2ZTFkYzQ3IiwidCI6IjVkNmNhMzU1LTJjNzQtNGI3Yy1hOTI2LTBlMGUxYjg0MjUxNiIsImMiOjl9"
-  }
+  },
+  {
+      id:5,
+      name: 'QR Generator',
+      description: "We provide a QR code generation service that enables you to create QR codes for quick access to information or specific actions",
+      img: require('../assets/5.png'),
+      link:"/qrCode-generator"
+}
+  
 
 ]
 
 export const ServicesData=[
   {id:1,
   h:"Backend Development",
-  p:" FORI creates systems and web applications where 'behind-the-scenes' functionality is always time and cost-efficient.",
+  p:"Fori creates systems and web applications where 'behind-the-scenes' functionality is always time and cost effcient",
   img:"backendDevelopment.jpg"
   },
 

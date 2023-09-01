@@ -6,6 +6,9 @@ import Form from './Contact_Components/Form/Form';
 
 
 const ContactUs = () => {
+const date = new Date();
+let year = date.getFullYear();  
+
   return (
     <>
     <div id='contact' className='ContactUs'>
@@ -16,7 +19,7 @@ const ContactUs = () => {
     
     
     <div className='copyWrite'>
-          <p className='para'>© 2021 FORI inc</p>
+          <p className='para'>© {year} FORI inc</p>
     </div>
     </>
 
