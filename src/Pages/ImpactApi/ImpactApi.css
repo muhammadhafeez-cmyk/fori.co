@@ -7,7 +7,7 @@
     padding-bottom: 10rem;
     width: 100vw;
     box-sizing: border-box;
-    color: var(--gray);
+color: var(--gray);
 
 }
 .vedio_container{
@@ -128,7 +128,7 @@
     justify-content: center;
     align-items: center;
     gap: 1.5rem;
-    /* margin-bottom: 4rem; */
+    margin-bottom: 4rem;
 }
 .countryselector{
     box-sizing: border-box;
