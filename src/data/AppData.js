@@ -26,7 +26,14 @@ export const data=[
       description: "We provides efficient solutions to measure environmental impact",
       img: require('../assets/04.webp'),
       link:"https://app.powerbi.com/view?r=eyJrIjoiMTZkMzM1NmYtMGIyYS00MTBhLTkxYWYtMTExNjg2ZTFkYzQ3IiwidCI6IjVkNmNhMzU1LTJjNzQtNGI3Yy1hOTI2LTBlMGUxYjg0MjUxNiIsImMiOjl9"
-  }
+  },
+  {
+    id:5,
+    name: 'QR Generator',
+    description: "We provide a QR code generation service that enables you to create QR codes for quick access to information or specific actions",
+    img: require('../assets/5.png'),
+    link:"/qrCode-generator"
+  },
 
 ]
 
@@ -53,8 +60,8 @@ export const ServicesData=[
   h:"Impact Dashboards",
   p:"Fori is leading in the path of business analytics to provide one stop shop solutions for informed decisions",
   img:"Co2.jpg"
-
 },
+
 ]
 
 export const partners=[
