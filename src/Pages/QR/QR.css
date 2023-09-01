@@ -78,6 +78,9 @@
   gap: 1rem;
   margin-top: 2rem;
 }
+.error_message{
+  color: red;
+}
 @media only screen and (max-width: 503px) {
   .qr{
     height: auto;
