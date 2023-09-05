@@ -67,11 +67,11 @@ function QR() {
         <div className="Selection_div">
           <div className="kmsshared">
             <h4 className="QRh4">Enter your url</h4>
-            <input className="QRurl" placeholder="url" type="text" id="url" name="url" value={data.url} onChange={valueUpdater} />
+            <input className="QRurl" placeholder="https://curatetomorrow.com" type="text" id="url" name="url" value={data.url} onChange={valueUpdater} />
           </div>
           <div className="kmsshared">
             <h4 className="QRh4">Enter required width</h4>
-            <input placeholder="width" type="number" min="100" id="width" name="width" value={data.width} onChange={valueUpdater} />
+            <input placeholder="100" type="number" min="100" id="width" name="width" value={data.width} onChange={valueUpdater} />
           </div>
         </div>
         {widthError && <p className="error_message">{widthError}</p>} {/* Display width error message */}
