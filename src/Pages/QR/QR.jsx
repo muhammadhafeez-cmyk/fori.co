@@ -5,6 +5,7 @@ import 'react-toastify/dist/ReactToastify.css';
 import './QR.css';
 import '../ImpactApi/ImpactApi.css';
 import Loading from '../../Components/Loading/Loading';
+import {AiOutlineInfoCircle} from 'react-icons/ai'
 
 function QR() {
   const [data, setData] = useState({ url: '', width: '' });
@@ -13,6 +14,12 @@ function QR() {
   const [Spinner, setSpinner] = useState(false);
   const [loading, setLoading] = useState(false);
   const [widthError, setWidthError] = useState('');
+  const [showInfoList, setShowInfoList] = useState(false);
+
+  const toggleInfoList = () => {
+    setShowInfoList(!showInfoList);
+  };
+
 
   const valueUpdater = (e) => {
     setData({ ...data, [e.target.name]: e.target.value });
@@ -67,10 +74,25 @@ function QR() {
         <div className="Selection_div">
           <div className="kmsshared">
             <h4 className="QRh4">Enter your url</h4>
-            <input className="QRurl" placeholder="https://curatetomorrow.com" type="text" id="url" name="url" value={data.url} onChange={valueUpdater} />
+            <input className="QRurl" placeholder="https://fori.co" type="text" id="url" name="url" value={data.url} onChange={valueUpdater} />
           </div>
           <div className="kmsshared">
-            <h4 className="QRh4">Enter required width</h4>
+          <h4 className="QRh4">
+          Enter required width
+          <AiOutlineInfoCircle type="button" className="info-button" onClick={(e) => { e.preventDefault(); toggleInfoList(); }}/>          
+        </h4>
+        {showInfoList ? 
+            <div className='infoTab'>
+
+              <ul className='ulInfoTab'>
+              <li>The width is in pixels.</li>
+              <li>Minimum width is 100 pixels.</li>
+              <li>Width will be equal to height (square image)</li>
+            </ul>
+            </div>
+            : ''
+      
+        }
             <input placeholder="100" type="number" min="100" id="width" name="width" value={data.width} onChange={valueUpdater} />
           </div>
         </div>
@@ -89,9 +111,11 @@ function QR() {
               <img src={imgData} alt="QR Code" />
             </div>
             <a ref={linkRef} href={imgData} download="qrcode.png" style={{ display: 'none' }}></a>
-            <button className="btn btn_primary calculate_btn" onClick={() => linkRef.current.click()}>
+            <div className='qrBTn'> 
+            <button className="btn btn_primary calculate_btn " onClick={() => linkRef.current.click()}>
               Download
             </button>
+            </div>
           </div>
         ) : null}
       </div>

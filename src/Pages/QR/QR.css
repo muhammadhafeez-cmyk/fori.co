@@ -4,9 +4,9 @@
   justify-content: center;
   align-items: center;
   width: 100%;
-  padding: 4rem 0rem;
+  padding: 10rem 0rem;
   background-color:rgb(40, 43, 53);
-  height: 100vh;
+  /* height: 100vh; */
 }
 .card_QR{
   width: 100%;
@@ -28,7 +28,12 @@
    margin-bottom:-11px;
 }
 .QRh4{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem;
   text-align: center;
+  font-size: large;
 }
 .QRurl{
   background-color: transparent !important;
@@ -54,6 +59,25 @@
   color: white;
 }
 
+.infoTab{
+  /* background-color:rgb(40, 43, 53); */
+  /* position: absolute; */
+  top: 50%;
+  left: 0;
+  padding: 10px;
+  z-index: 1;
+  color: var(--color-text-calc1);
+  border-radius: 5px;
+}
+.ulInfoTab{
+  list-style: inside;
+}
+
+.info-button{
+  color: white;
+  font-size: large;
+}
+
 .submit{ 
   background:rgba(197,62,126,.33) ! important;
   color:#fff;
@@ -77,13 +101,26 @@
   align-items: center;
   gap: 1rem;
   margin-top: 2rem;
+  padding: 1rem 2rem;
 }
 .error_message{
   color: red;
 }
+.qrBTn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 2rem;
+}
+@media only screen and (max-width: 1200px) {
+  .qr{
+    padding: 7rem 0rem;
+  }
+
+}
 @media only screen and (max-width: 503px) {
   .qr{
-    height: auto;
+    padding: 5rem 0rem;
   }
 
 }
