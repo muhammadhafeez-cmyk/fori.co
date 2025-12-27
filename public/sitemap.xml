@@ -3,20 +3,4 @@
     <loc>https://fori.co/</loc>
     <priority>1.0</priority>
   </url>
-  <url>
-    <loc>https://fori.co/about</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://fori.co/products</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://fori.co/services</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://fori.co/contact</loc>
-    <priority>0.8</priority>
-  </url>
 </urlset>
