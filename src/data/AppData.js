@@ -40,25 +40,25 @@ export const data=[
 export const ServicesData=[
   {id:1,
   h:"Backend Development",
-  p:" FORI creates systems and web applications where 'behind-the-scenes' functionality is always time and cost-efficient.",
+  p:" We create scalable, secure, and cost-efficient backend systems and web apps for seamless mobility and sustainable solutions",
   img:"backendDevelopment.jpg"
   },
 
   {id:2,
   h:"Mobility Solutions",
-  p:"Business mobility solutions will help you rapidly grow your business on a lesser cost of environmental damages",
+  p:"Our mobility solutions scale ride-sharing and fleet operations while reducing environmental impact through smart routing and emission tracking",
   img:"mobilitysolution.jpg"
 
   },
   {id:3,
   h:"Bluetooth Integrations",
-  p:"Fori enables Bluetooth integration, including network stacks, which allows a device to exchange data wirelessly",
+  p:"Fori delivers seamless Bluetooth integration for IoT and mobility devices, enabling smart, connected transport solutions",
   img:"bluetooth.jpg"
 
 },
   {id:4,
   h:"Impact Dashboards",
-  p:"Fori is leading in the path of business analytics to provide one stop shop solutions for informed decisions",
+  p:"Our dashboards track carbon, mobility KPIs, and sustainability metrics for data-driven, greener decisions",
   img:"Co2.jpg"
 },
 
