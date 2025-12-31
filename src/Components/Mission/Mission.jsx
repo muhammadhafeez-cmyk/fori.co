@@ -10,7 +10,7 @@ const Mission = () => {
         </div>
         <div className='Mission_heading'>
         <p>Our Mission</p>
-        <p>To Provide Shared Global Digital Economy, with a laser-like focus on environmental issues and unprecedented value creation for our planet and its people</p> 
+        <p>Our mission is to foster a shared global digital economy centered on sustainability. We solve environmental challenges through innovative ride-sharing platforms, accurate carbon tracking tools, and intelligent dashboards that enable eco-friendly, data-backed decisions</p> 
         </div>
     </div>
   )
