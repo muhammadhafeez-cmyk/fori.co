@@ -30,17 +30,17 @@ const ForiBanner = () => {
 
         <SwiperSlide>
             <div className="slide1">
-                <h1 className="banner_slide">Where Data and Creativity Comes Together!</h1>
+                <h1 className="banner_slide">Building Sustainable Mobility Solutions with Data-Driven Innovation</h1>
             </div>
         </SwiperSlide>
         <SwiperSlide>
             <div className="slide2">
-                <h1 className="banner_slide">Empowering Ride Sharing</h1>
+                <h1 className="banner_slide">Accelerating Impact-Focused Startups Through Green Ride-Sharing and Carbon Emission Tracking Technology</h1>
             </div>
         </SwiperSlide>
         <SwiperSlide>
             <div className="slide3">
-                <h1 className="banner_slide">Striving for Safer and a Better World</h1>
+                <h1 className="banner_slide">At Fori, we build sustainable mobility solutions that support ride-sharing, cut carbon emissions, and deliver measurable environmental impact</h1>
             </div>
         </SwiperSlide>
 
