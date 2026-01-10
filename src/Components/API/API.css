@@ -1,0 +1,156 @@
+.Api_section{
+    height: 100vh;
+    position: relative;
+  }
+  
+  
+  .swiper {
+    width: 100%;
+    height: 100%;
+    background: #000;
+  
+  }
+  .slide_bg{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),url('../../assets/api.webp');
+  
+  }
+  
+  .swiper-slide {
+    font-size: 18px;
+    color:var(--white);
+    text-shadow: 0 1px 0 black;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    /* padding: 10% 20%; */
+  }
+  
+  .learn_more{
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+  .lets_talk{
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    height: 2rem;
+    
+  
+  }
+  .lets_talk_icon{
+    font-size: 2rem;
+    color:orange;
+  }
+  .lets_talk_icon:hover{
+    font-size: 3rem;
+  }
+  
+  .parallax-bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 130%;
+    height: 100%;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-position: center;
+  }
+  .slider_span{
+      margin-top: 2rem;
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: 0.5rem;
+  
+  }
+  
+  .swiper-slide .title {
+    font-size: 41px;
+    font-weight: 300;
+    width: 60%;
+    margin-bottom: 1.5rem;
+  }
+  
+  
+  .swiper-slide .subtitle {
+    font-size: 21px;
+  }
+  
+  .swiper-slide .text {
+    font-size: 14px;
+    max-width: 400px;
+    line-height: 1.3;
+  }
+  .text_controller{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    position: absolute;
+    top: 8rem;
+    left:6rem;
+    right: 6rem;
+  }
+  .text p{
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+
+  }
+  .btn_API{
+    padding:1em 2em;
+    color: var(--black);
+    background-color: #f7f9fa;
+   border-radius: 0.2rem;
+   /* font: 1em;
+   font-weight: 600; */
+  transition: all 500ms ease-in-out;
+
+   margin-top: 1rem;
+   
+   border:1px solid rgb(247, 248, 248);
+    
+  }
+  .btn_API:hover{
+    background-color: rgba(0,0,0,0.4);
+    color: var(--white);
+    cursor: pointer;
+    }
+  @media screen and (max-width:900px) {
+      .text_controller{
+        left:4rem;
+        right: 4rem;
+      }
+      .swiper-slide .title {
+        font-size: 41px;
+        width: 100%;
+        line-height:2.7rem;
+
+      }
+      
+}
+
+@media screen and (max-width:600px) {
+ 
+  .text_controller{
+    left:4rem;
+    right: 4rem;
+  }
+  .swiper-slide .title {
+    font-size: 1.5rem;
+    line-height:2.7rem;
+
+  }
+  
+}
+
+@media screen and (max-width:320px) {
+ 
+  .text_controller{
+    top: 4rem;
+    left:2rem;
+    right: 2rem;
+  }
+
+  
+}
+  

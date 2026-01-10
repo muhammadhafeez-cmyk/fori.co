@@ -1,0 +1,14 @@
+.map{padding: 2rem;}
+
+.mark{
+    width: 5px;
+    height: 5px;
+    background-color: black;
+}
+
+.map_child{
+    display: flex;
+    /* padding-top: 0.5rem; */
+    align-items: center;
+    gap: 1rem;
+}
