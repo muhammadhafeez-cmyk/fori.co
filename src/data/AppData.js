@@ -40,28 +40,27 @@ export const data=[
 export const ServicesData=[
   {id:1,
   h:"Backend Development",
-  p:" We create scalable, secure, and cost-efficient backend systems and web apps for seamless mobility and sustainable solutions",
+  p:" Scalable, secure systems powering your mobility apps – built for performance and cost efficiency.",
   img:"backendDevelopment.jpg"
   },
 
   {id:2,
   h:"Mobility Solutions",
-  p:"Our mobility solutions scale ride-sharing and fleet operations while reducing environmental impact through smart routing and emission tracking",
+  p:"Custom ride-sharing and fleet platforms with smart routing to minimize emissions and maximize efficiency.",
   img:"mobilitysolution.jpg"
 
   },
   {id:3,
   h:"Bluetooth Integrations",
-  p:"Fori delivers seamless Bluetooth integration for IoT and mobility devices, enabling smart, connected transport solutions",
+  p:"Connect devices seamlessly for real-time data in connected transport ecosystems.",
   img:"bluetooth.jpg"
 
 },
   {id:4,
   h:"Impact Dashboards",
-  p:"Our dashboards track carbon, mobility KPIs, and sustainability metrics for data-driven, greener decisions",
+  p:"Visualize carbon footprints, KPIs, and sustainability metrics for actionable insights.",
   img:"Co2.jpg"
-},
-
+  }
 ]
 
 export const partners=[
@@ -105,5 +104,26 @@ export const partners=[
       id: 10,
       logo: "jazz.png"
     },
+  ];
+
+  export const socialLinks = [
+    {
+      id: 1,
+      platform: 'LinkedIn',
+      url: 'https://www.linkedin.com/company/foriinc',
+      icon: 'BsLinkedin'
+    },
+    {
+      id: 2,
+      platform: 'Facebook',
+      url: 'https://facebook.com/fori',
+      icon: 'BsFacebook'
+    },
+    {
+      id: 3,
+      platform: 'Instagram',
+      url: 'https://instagram.com/fori',
+      icon: 'BsInstagram'
+    }
   ];
 
