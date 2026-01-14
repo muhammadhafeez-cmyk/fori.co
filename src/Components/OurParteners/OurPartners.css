@@ -17,15 +17,20 @@
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  align-items: center;   /* 👈 centers child elements horizontally */
+  text-align: center;    /* 👈 centers the text itself */
 }
 
 
 .Partners-Cards-Parent{
-    display:flex;
+    display: flex;
     width: 60%;
-    flex-wrap:wrap;
-    gap:2rem;
+    flex-wrap: wrap;
+    gap: 2rem;
     margin-top: 3rem;
+
+    margin-left: auto;
+    margin-right: auto;   /* 👈 centers the whole cards container */
 }
 .Partner-card{
     width:7.5rem;

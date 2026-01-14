@@ -25,14 +25,14 @@ const Info = () => {
       <div className="social_links">
         <h4>Follow Us</h4>
         <div className="social_icons">
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="social_icon">
-            <BsLinkedin />
+          <a href="https://www.linkedin.com/company/foriinc/" target="_blank" rel="noopener noreferrer" className="social_link_text">
+            <BsLinkedin className="social_link_icon" />
+            <span>LinkedIn</span>
           </a>
-          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="social_icon">
-            <BsFacebook />
-          </a>
-          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="social_icon">
-            <BsInstagram />
+         
+          <a href="https://www.instagram.com/fori_inc/" target="_blank" rel="noopener noreferrer" className="social_link_text">
+            <BsInstagram className="social_link_icon" />
+            <span>Instagram</span>
           </a>
         </div>
       </div>
