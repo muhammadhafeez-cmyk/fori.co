@@ -4,9 +4,9 @@ import { BsArrowRightShort } from 'react-icons/bs';
 
 // ...component data...
 const caseStudiesData = [
-  { id:1, company:"GreenRide Oslo", title:"Cutting Fleet Emissions by 42% in 6 Months", description:"A Nordic ride-sharing startup reduced their carbon footprint through Fori's intelligent routing and fleet optimization platform.", metrics:[{value:"42%",label:"Emissions Reduced"},{value:"3,500",label:"Tonnes CO₂ Saved"}], icon:"🚗" },
-  { id:2, company:"EcoTransit Dubai", title:"Scaling EV Fleet with Real-Time Carbon Tracking", description:"Middle East's fastest-growing mobility platform leveraged Fori's dashboards to track and optimize their environmental impact.", metrics:[{value:"85%",label:"EV Adoption"},{value:"12K",label:"Daily Rides Tracked"}], icon:"⚡" },
-  { id:3, company:"ShareMove Berlin", title:"Data-Driven Growth: From Pilot to 50K Users", description:"European mobility startup used Fori's analytical dashboards to make strategic decisions, scaling efficiently while staying green.", metrics:[{value:"50K",label:"Active Users"},{value:"30%",label:"Cost Savings"}], icon:"📊" }
+  { id:1, company:"GreenRide Oslo", title:"Cutting Fleet Emissions by 42% in 6 Months", description:"A Nordic ride-sharing startup reduced their carbon footprint through Fori's intelligent routing and fleet optimization platform.", metrics:[{value:"42%",label:"Emissions Reduced"},{value:"3,500",label:"Tonnes CO₂ Saved"}]  },
+  { id:2, company:"EcoTransit Dubai", title:"Scaling EV Fleet with Real-Time Carbon Tracking", description:"Middle East's fastest-growing mobility platform leveraged Fori's dashboards to track and optimize their environmental impact.", metrics:[{value:"85%",label:"EV Adoption"},{value:"12K",label:"Daily Rides Tracked"}] },
+  { id:3, company:"ShareMove Berlin", title:"Data-Driven Growth: From Pilot to 50K Users", description:"European mobility startup used Fori's analytical dashboards to make strategic decisions, scaling efficiently while staying green.", metrics:[{value:"50K",label:"Active Users"},{value:"30%",label:"Cost Savings"}] }
 ];
 
 const CaseStudies = () => {

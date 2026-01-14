@@ -11,8 +11,7 @@ const resourcesData = [
     icon: foriFlyCover,
     title: "Fori Fly",
     description:
-      "Fori Fly is an aviation mobility platform designed to streamline air travel operations. It helps operators manage flights, optimize logistics, and improve efficiency across aviation services.",
-    cta: "Visit Fori Fly",
+      "Fori Fly is a smart fleet and mobility platform that helps organizations optimize vehicle operations, reduce costs, and enable seamless fleet sharing.",
     url: "https://fly.fori.co",
     variant: ""
   },
